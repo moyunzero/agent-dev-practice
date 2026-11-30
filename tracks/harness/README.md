@@ -1,6 +1,6 @@
 # Harness 轨（阶段②）— WorkBuddy 风格桌面 Agent 工程课
 
-> **状态**：`in_progress`（s01–s16 `available`；后续章节按学会进度发布）  
+> **状态**：`in_progress`（s01–s17 `available`；后续章节按学会进度发布）  
 > **轨登记**：[docs/TRACKS.md](../../docs/TRACKS.md) · **上游蓝图**：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)
 
 模型是大脑，Harness 是操作系统。本目录是本仓**可跑切片**：每章一个 `code.py`，默认离线 `--demo`。
@@ -37,7 +37,8 @@ python3 s01_agent_loop/code.py --demo
 | s14 | Context Compact | `available` | [s14_context_compact](./s14_context_compact/) | [notes](../../notes/learn-workbuddy/s14-context-compact.md) |
 | s15 | Prompt Assembly | `available` | [s15_prompt_assembly](./s15_prompt_assembly/) | [notes](../../notes/learn-workbuddy/s15-prompt-assembly.md) |
 | s16 | Skills System | `available` | [s16_skills_system](./s16_skills_system/) | [notes](../../notes/learn-workbuddy/s16-skills-system.md) |
-| s17–s24 | MCP → 综合 | `planned` | — | — |
+| s17 | MCP Connectors | `available` | [s17_mcp_connectors](./s17_mcp_connectors/) | [notes](../../notes/learn-workbuddy/s17-mcp-connectors.md) |
+| s18–s24 | Experts → 综合 | `planned` | — | — |
 
 ## 目录说明
 
