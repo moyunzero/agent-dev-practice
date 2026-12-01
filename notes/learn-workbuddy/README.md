@@ -21,6 +21,7 @@
 | s15 | Prompt Assembly | `available` | [s15-prompt-assembly.md](./s15-prompt-assembly.md) | [tracks](../../tracks/harness/s15_prompt_assembly/) |
 | s16 | Skills System | `available` | [s16-skills-system.md](./s16-skills-system.md) | [tracks](../../tracks/harness/s16_skills_system/) |
 | s17 | MCP Connectors | `available` | [s17-mcp-connectors.md](./s17-mcp-connectors.md) | [tracks](../../tracks/harness/s17_mcp_connectors/) |
-| s18+ | 后续章节 | `planned` | — | — |
+| s18 | Experts System | `available` | [s18-experts-system.md](./s18-experts-system.md) | [tracks](../../tracks/harness/s18_experts_system/) |
+| s19+ | 后续章节 | `planned` | — | — |
 
 上游完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。
