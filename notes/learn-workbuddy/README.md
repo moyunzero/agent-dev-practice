@@ -25,6 +25,7 @@
 | s19 | Visualizer | `available` | [s19-visualizer.md](./s19-visualizer.md) | [tracks](../../tracks/harness/s19_visualizer/) |
 | s20 | Result Presentation | `available` | [s20-result-presentation.md](./s20-result-presentation.md) | [tracks](../../tracks/harness/s20_result_presentation/) |
 | s21 | SQLite Database | `available` | [s21-sqlite-database.md](./s21-sqlite-database.md) | [tracks](../../tracks/harness/s21_sqlite_database/) |
-| s22+ | 后续章节 | `planned` | — | — |
+| s22 | Automation Scheduler | `available` | [s22-automation-scheduler.md](./s22-automation-scheduler.md) | [tracks](../../tracks/harness/s22_automation_scheduler/) |
+| s23+ | 后续章节 | `planned` | — | — |
 
 上游完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。
