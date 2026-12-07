@@ -22,6 +22,7 @@
 | s16 | Skills System | `available` | [s16-skills-system.md](./s16-skills-system.md) | [tracks](../../tracks/harness/s16_skills_system/) |
 | s17 | MCP Connectors | `available` | [s17-mcp-connectors.md](./s17-mcp-connectors.md) | [tracks](../../tracks/harness/s17_mcp_connectors/) |
 | s18 | Experts System | `available` | [s18-experts-system.md](./s18-experts-system.md) | [tracks](../../tracks/harness/s18_experts_system/) |
-| s19+ | 后续章节 | `planned` | — | — |
+| s19 | Visualizer | `available` | [s19-visualizer.md](./s19-visualizer.md) | [tracks](../../tracks/harness/s19_visualizer/) |
+| s20+ | 后续章节 | `planned` | — | — |
 
 上游完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。
