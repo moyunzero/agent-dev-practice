@@ -1,6 +1,6 @@
 # Agent Dev Practice
 
-**两条可跟学习轨**：① AgentGuide 开发岗 Day1–60；② WorkBuddy 风格 Harness 深挖（s01–s22 可跑）。
+**两条可跟学习轨**：① AgentGuide 开发岗 Day1–60；② WorkBuddy 风格 Harness 深挖（s01–s23 可跑）。
 
 [AgentGuide](https://github.com/adongwanai/AgentGuide) / [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 告诉你学什么；本仓库给你：**可验收的代码 + 零基础长文**。  
 阶段①带走两套简历级项目（智能客服 RAG + 投研 Multi-Agent）；阶段②看清桌面 Agent 的循环、分发、延迟加载与权限治理。
@@ -9,7 +9,7 @@
 [![uv](https://img.shields.io/badge/uv-ready-orange)](https://docs.astral.sh/uv/)
 [![Ollama](https://img.shields.io/badge/LLM-Ollama-black)](https://ollama.com/)
 [![Day 1–60](https://img.shields.io/badge/Day_1--60-available-brightgreen)](docs/ROADMAP.md)
-[![Harness s01–s22](https://img.shields.io/badge/Harness-s01--s22-available-brightgreen)](tracks/harness/)
+[![Harness s01–s23](https://img.shields.io/badge/Harness-s01--s23-available-brightgreen)](tracks/harness/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > **目录小提示：** 第 7–8 周共用 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)（上游把工业项目与面试合成一块），不是少做一周。  
@@ -22,7 +22,7 @@
 | 轨 | 适合谁 | 公开代码 | 长文 | 状态 |
 |----|--------|----------|------|------|
 | **① AgentGuide** | 按 8 周把 API / RAG / Agent / 可观测 / 工业项目跑通 | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/weekXX/`](notes/) | `available` |
-| **② Harness** | 通关后深挖桌面 Agent 工程（loop → 权限 → 壳 → Sidecar → Session → 路由 → JSONL → Memory → 大输出外置 → 上下文压缩 → Prompt 组装 → Skills → MCP → Experts → Visualizer → Result Presentation → SQLite Database → Automation Scheduler） | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | `in_progress`（s01–s22 `available`） |
+| **② Harness** | 通关后深挖桌面 Agent 工程（loop → 权限 → 壳 → Sidecar → Session → 路由 → JSONL → Memory → 大输出外置 → 上下文压缩 → Prompt 组装 → Skills → MCP → Experts → Visualizer → Result Presentation → SQLite Database → Automation Scheduler → Audit & Sandbox） | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | `in_progress`（s01–s23 `available`） |
 
 ```bash
 # 阶段①：最小 API
@@ -124,6 +124,7 @@ curl -s -X POST http://127.0.0.1:8002/ask \
 | R | **Result Presentation** | present_files；首项自动打开；artifact cards | [s20](tracks/harness/s20_result_presentation/) |
 | S | **SQLite Database** | WAL；7 表；JSONL vs SQLite；软删除；用量追踪 | [s21](tracks/harness/s21_sqlite_database/) |
 | T | **Automation Scheduler** | RRULE 与 next_run；到期三条件；执行留痕；恢复后时刻变化 | [s22](tracks/harness/s22_automation_scheduler/) |
+| U | **Audit & Sandbox** | SHA256 哈希链；链外锚点防删尾；命令分级与路径边界；macOS 三层沙盒 | [s23](tracks/harness/s23_audit_sandbox/) |
 
 ```bash
 cd tracks/harness
@@ -148,6 +149,7 @@ python3 s19_visualizer/code.py --demo
 python3 s20_result_presentation/code.py --demo
 python3 s21_sqlite_database/code.py --demo
 python3 s22_automation_scheduler/code.py --demo
+python3 s23_audit_sandbox/code.py --demo
 ```
 
 长文索引：[notes/learn-workbuddy](notes/learn-workbuddy/) · 轨说明：[tracks/harness](tracks/harness/)
@@ -234,7 +236,7 @@ flowchart LR
 agent-dev-practice/
 ├── tracks/
 │   ├── agentguide/        # 轨①：week01/ … week07/
-│   └── harness/           # 轨②：s01–s22 可跑切片
+│   └── harness/           # 轨②：s01–s23 可跑切片
 ├── notes/
 │   ├── weekXX/            # 轨① 长文
 │   └── learn-workbuddy/   # 轨② 长文
@@ -322,7 +324,8 @@ agent-dev-practice/
 | s20 | Result Presentation | [s20](tracks/harness/s20_result_presentation/) | [📖](notes/learn-workbuddy/s20-result-presentation.md) |
 | s21 | SQLite Database | [s21](tracks/harness/s21_sqlite_database/) | [📖](notes/learn-workbuddy/s21-sqlite-database.md) |
 | s22 | Automation Scheduler | [s22](tracks/harness/s22_automation_scheduler/) | [📖](notes/learn-workbuddy/s22-automation-scheduler.md) |
-| s23–s24 | Audit & Sandbox → 综合 | `planned` | — |
+| s23 | Audit & Sandbox | [s23](tracks/harness/s23_audit_sandbox/) | [📖](notes/learn-workbuddy/s23-audit-sandbox.md) |
+| s24 | Comprehensive | `planned` | — |
 
 完整说明：[tracks/harness/README.md](tracks/harness/README.md)
 
@@ -363,7 +366,7 @@ Day4+ 会装 torch。关其它占内存程序，或只进单个 day 目录 sync�
 <details>
 <summary><strong>8 周主线 / Harness 更新到哪了？</strong></summary>
 
-轨①：**Day 1–60 全部 `available`。** 轨②：s01–s22 `available`，后续章节按进度发布。
+轨①：**Day 1–60 全部 `available`。** 轨②：s01–s23 `available`，后续章节按进度发布。
 </details>
 
 ---
