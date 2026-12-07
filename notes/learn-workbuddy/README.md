@@ -24,6 +24,7 @@
 | s18 | Experts System | `available` | [s18-experts-system.md](./s18-experts-system.md) | [tracks](../../tracks/harness/s18_experts_system/) |
 | s19 | Visualizer | `available` | [s19-visualizer.md](./s19-visualizer.md) | [tracks](../../tracks/harness/s19_visualizer/) |
 | s20 | Result Presentation | `available` | [s20-result-presentation.md](./s20-result-presentation.md) | [tracks](../../tracks/harness/s20_result_presentation/) |
-| s21+ | 后续章节 | `planned` | — | — |
+| s21 | SQLite Database | `available` | [s21-sqlite-database.md](./s21-sqlite-database.md) | [tracks](../../tracks/harness/s21_sqlite_database/) |
+| s22+ | 后续章节 | `planned` | — | — |
 
 上游完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。
