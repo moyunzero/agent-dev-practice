@@ -8,7 +8,7 @@
 | id | 公开名 | 阶段 | 公开代码 | 对外笔记 | 私人进度（不上传） | 状态 |
 |----|--------|------|----------|----------|-------------------|------|
 | `agentguide` | AgentGuide 开发岗 Day1–60 | ① | [`tracks/agentguide/`](../tracks/agentguide/)（内含 `week01/`…`week07/`） | [`notes/weekXX/`](../notes/) | 根目录 `PROGRESS.md` + 各 day `LEARN.md` | `available` |
-| `harness` | WorkBuddy / Harness 深挖 | ② | [`tracks/harness/`](../tracks/harness/) | [`notes/learn-workbuddy/`](../notes/learn-workbuddy/) | `learn-workbuddy-main/`（gitignore） | `in_progress` |
+| `harness` | WorkBuddy / Harness 深挖 | ② | [`tracks/harness/`](../tracks/harness/) | [`notes/learn-workbuddy/`](../notes/learn-workbuddy/) | `learn-workbuddy-main/`（gitignore） | `available`（s01–s24） |
 
 ## 怎么加第 3 条轨
 

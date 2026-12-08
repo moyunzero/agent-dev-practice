@@ -27,6 +27,6 @@
 | s21 | SQLite Database | `available` | [s21-sqlite-database.md](./s21-sqlite-database.md) | [tracks](../../tracks/harness/s21_sqlite_database/) |
 | s22 | Automation Scheduler | `available` | [s22-automation-scheduler.md](./s22-automation-scheduler.md) | [tracks](../../tracks/harness/s22_automation_scheduler/) |
 | s23 | Audit & Sandbox | `available` | [s23-audit-sandbox.md](./s23-audit-sandbox.md) | [tracks](../../tracks/harness/s23_audit_sandbox/) |
-| s24 | Comprehensive | `planned` | — | — |
+| s24 | Comprehensive | `available` | [s24-comprehensive.md](./s24-comprehensive.md) | [tracks](../../tracks/harness/s24_comprehensive/) |
 
 上游完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。
