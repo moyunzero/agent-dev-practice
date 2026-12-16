@@ -1,0 +1,51 @@
+# AI Engineering track (③) — From Scratch, 20 phases
+
+[中文](./README.md) · [English](./README.en.md)
+
+> **Status:** `in_progress` (runnable slices publish per mastered lesson)  
+> **Registry:** [docs/TRACKS.md](../../docs/TRACKS.md) · **Upstream:** [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+
+Build the small version first, then map it to production libraries. This folder holds **runnable teaching slices** only. Layout mirrors upstream `phases/<phase>/<lesson>/`.
+
+Long-form notes (Chinese): [`notes/ai-engineering/`](../../notes/ai-engineering/). Full lesson docs, quizzes, and multi-language code stay upstream. See [NOTICE.md](./NOTICE.md).
+
+## Phase index
+
+| Phase | Topic | Status | Slice root |
+|------:|-------|:------:|------------|
+| 0 | Setup & Tooling | `in_progress` | [p00-setup-and-tooling](./p00-setup-and-tooling/) ([01 Dev Environment](./p00-setup-and-tooling/01-dev-environment/) `available`) |
+| 1 | Math Foundations | `planned` | — |
+| 2 | ML Fundamentals | `planned` | — |
+| 3 | Deep Learning Core | `planned` | — |
+| 4 | Computer Vision | `planned` | — |
+| 5 | NLP Foundations to Advanced | `planned` | — |
+| 6 | Speech and Audio | `planned` | — |
+| 7 | Transformers Deep Dive | `planned` | — |
+| 8 | Generative AI | `planned` | — |
+| 9 | Reinforcement Learning | `planned` | — |
+| 10 | LLMs from Scratch | `planned` | — |
+| 11 | LLM Engineering | `planned` | — |
+| 12 | Multimodal AI | `planned` | — |
+| 13 | Tools and Protocols | `planned` | — |
+| 14 | Agent Engineering | `planned` | — |
+| 15 | Autonomous Systems | `planned` | — |
+| 16 | Multi-Agent and Swarms | `planned` | — |
+| 17 | Infrastructure and Production | `planned` | — |
+| 18 | Ethics, Safety, Alignment | `planned` | — |
+| 19 | Capstone Projects | `planned` | — |
+
+## Slice layout
+
+```text
+tracks/ai-engineering/
+  p00-setup-and-tooling/
+    01-dev-environment/     # after mastery
+      README.md
+      code/
+```
+
+Status words: `planned` → `in_progress` → `available`.
+
+## Relation to tracks ① and ②
+
+Independent of whether ①/② are finished. Start at **Phase 0 · Dev Environment** and follow upstream order.

@@ -1,0 +1,10 @@
+# Phase 0 — Setup & Tooling
+
+> **状态**：`in_progress`  
+> **上游**：[`phases/00-setup-and-tooling/`](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling)
+
+课级可跑切片在掌握并同步后出现于此目录下。尚未发布的课保持 `planned`，不预建空壳。
+
+| # | Lesson | 状态 | 切片 | 长文 |
+|---|--------|:----:|------|------|
+| 01 | Dev Environment | `available` | [01-dev-environment](./01-dev-environment/) | [notes](../../../notes/ai-engineering/p00/01-dev-environment.md) |

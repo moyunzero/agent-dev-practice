@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" role="img" aria-labelledby="title desc">
+  <!-- Static export of upstream figure id `s0-env-stack`
+       (site/figures-setup.js · AI Engineering from Scratch · MIT).
+       Labels/caption match the original lesson figure. -->
+  <title id="title">THE FOUR-LAYER STACK</title>
+  <desc id="desc">system, managers, runtimes, libraries assemble in order. Each layer stands on the one below it.</desc>
+  <style>
+    .bg{fill:#fafaf5}.surf{fill:#eeeeee}.ink{fill:#1a1a1a}.mute{fill:#777777}.soft{fill:#555555}.bp{fill:#3553ff}
+    .box{stroke:#555555;stroke-width:1.4}.box-top{stroke:#3553ff;stroke-width:1.4}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#080b18}.surf{fill:#10162c}.ink{fill:#f4f1e8}.mute{fill:#aab2cf}.soft{fill:#d9dded}.bp{fill:#7892ff}
+      .box{stroke:#d9dded}.box-top{stroke:#7892ff}
+    }
+  </style>
+  <rect class="bg" width="520" height="270"/>
+
+  <text class="mono bp" x="260" y="36" font-size="10" text-anchor="middle">python -c "import torch"  ·  ok</text>
+
+  <!-- layer 4 -->
+  <g transform="translate(260 82)">
+    <rect class="surf box-top" x="-160" y="-17" width="320" height="34" rx="3"/>
+    <text class="mono bp" x="-148" y="4" font-size="10" text-anchor="start">4 · AI libraries</text>
+    <text class="mono mute" x="148" y="4" font-size="9" text-anchor="end">torch, jax, transformers</text>
+  </g>
+  <!-- layer 3 -->
+  <g transform="translate(260 124)">
+    <rect class="bg box" x="-160" y="-17" width="320" height="34" rx="3"/>
+    <text class="mono ink" x="-148" y="4" font-size="10" text-anchor="start">3 · language runtimes</text>
+    <text class="mono mute" x="148" y="4" font-size="9" text-anchor="end">Python 3.11+, Node 20+, Rust</text>
+  </g>
+  <!-- layer 2 -->
+  <g transform="translate(260 166)">
+    <rect class="bg box" x="-160" y="-17" width="320" height="34" rx="3"/>
+    <text class="mono ink" x="-148" y="4" font-size="10" text-anchor="start">2 · package managers</text>
+    <text class="mono mute" x="148" y="4" font-size="9" text-anchor="end">uv, pnpm, cargo</text>
+  </g>
+  <!-- layer 1 -->
+  <g transform="translate(260 208)">
+    <rect class="bg box" x="-160" y="-17" width="320" height="34" rx="3"/>
+    <text class="mono ink" x="-148" y="4" font-size="10" text-anchor="start">1 · system</text>
+    <text class="mono mute" x="148" y="4" font-size="9" text-anchor="end">OS, drivers, CUDA / Metal</text>
+  </g>
+
+  <text class="mono mute" x="260" y="250" font-size="9" text-anchor="middle">each layer stands on the one below it</text>
+</svg>

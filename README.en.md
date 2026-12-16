@@ -4,15 +4,16 @@
 
 **A day-by-day Agent / RAG practice repo: copy-paste acceptance checks, beginner-friendly write-ups, and portfolio-ready projects when you finish.**
 
-Two tracks: ① aligned with [AgentGuide](https://github.com/adongwanai/AgentGuide) eng track Day1–60 (API → RAG → Agent → observability → industry projects); ② aligned with [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) Harness s01–s24 (desktop agent loop / permissions / memory / audit). After track ① you leave with two demos: customer-service RAG + research Multi-Agent.
+Three tracks: ① aligned with [AgentGuide](https://github.com/adongwanai/AgentGuide) eng track Day1–60 (API → RAG → Agent → observability → industry projects); ② aligned with [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) Harness s01–s24 (desktop agent loop / permissions / memory / audit); ③ aligned with [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) across 20 phases (math → LLM → agents; build from scratch, then map to production). After track ① you leave with two demos: customer-service RAG + research Multi-Agent.
 
-> **For English readers:** start here → [Track ① code](tracks/agentguide/README.en.md) or [Track ② code](tracks/harness/README.en.md). Each day/chapter folder has acceptance commands you can copy. Long-form tutorials under `notes/` are still **Chinese**; English indexes: [notes/agentguide](notes/agentguide/README.en.md) · [notes/learn-workbuddy](notes/learn-workbuddy/README.en.md).
+> **For English readers:** start here → [Track ① code](tracks/agentguide/README.en.md), [Track ② code](tracks/harness/README.en.md), or [Track ③ code](tracks/ai-engineering/README.en.md). Each day/chapter/lesson folder has acceptance commands you can copy. Long-form tutorials under `notes/` are still **Chinese**; English indexes: [notes/agentguide](notes/agentguide/README.en.md) · [notes/learn-workbuddy](notes/learn-workbuddy/README.en.md) · [notes/ai-engineering](notes/ai-engineering/README.en.md).
 
 [![Python](https://img.shields.io/badge/Python-3.12+-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![uv](https://img.shields.io/badge/uv-ready-orange)](https://docs.astral.sh/uv/)
 [![Ollama](https://img.shields.io/badge/LLM-Ollama-black)](https://ollama.com/)
 [![Day 1–60](https://img.shields.io/badge/Day_1--60-available-brightgreen)](docs/ROADMAP.md)
 [![Harness s01–s24](https://img.shields.io/badge/Harness-s01--s24-available-brightgreen)](tracks/harness/)
+[![AIEFS 20 Phase](https://img.shields.io/badge/AIEFS-20_Phase-in_progress-yellow)](tracks/ai-engineering/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ```mermaid
@@ -29,12 +30,18 @@ flowchart TB
     H2 --> H3[Memory / Context / Prompt]
     H3 --> H4[Skills / MCP / Audit]
   end
+  subgraph T3["Track ③ AI Engineering · 20 phases"]
+    direction LR
+    A1[Setup / Math / ML] --> A2[DL / LLM / RAG]
+    A2 --> A3[Tools / Agents / Prod]
+  end
   T1 -.->|after track ①| T2
+  T1 -.->|parallel or next| T3
 ```
 
 | Runnable code | Write-ups (EN indexes) | Track registry |
 |---------------|------------------------|----------------|
-| [`tracks/agentguide/`](tracks/agentguide/README.en.md) · [`tracks/harness/`](tracks/harness/README.en.md) | [`notes/agentguide/`](notes/agentguide/README.en.md) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/README.en.md) | [`docs/TRACKS.md`](docs/TRACKS.md) |
+| [`tracks/agentguide/`](tracks/agentguide/README.en.md) · [`tracks/harness/`](tracks/harness/README.en.md) · [`tracks/ai-engineering/`](tracks/ai-engineering/README.en.md) | [`notes/agentguide/`](notes/agentguide/README.en.md) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/README.en.md) · [`notes/ai-engineering/`](notes/ai-engineering/README.en.md) | [`docs/TRACKS.md`](docs/TRACKS.md) |
 
 ---
 
@@ -52,6 +59,7 @@ This repo splits work by day / chapter. Every directory README lists **files →
 |--|--------------|-----------|
 | Track ① | [AgentGuide](https://github.com/adongwanai/AgentGuide) eng roadmap | [`tracks/agentguide/`](tracks/agentguide/) + [`notes/agentguide/`](notes/agentguide/) |
 | Track ② | [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) Harness course | [`tracks/harness/`](tracks/harness/) + [`notes/learn-workbuddy/`](notes/learn-workbuddy/) |
+| Track ③ | [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | [`tracks/ai-engineering/`](tracks/ai-engineering/) + [`notes/ai-engineering/`](notes/ai-engineering/) |
 
 > Weeks 7–8 share [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md) (AgentGuide merges industry projects + interview prep). Not a missing week.
 
@@ -87,14 +95,15 @@ cd tracks/harness && pip install -r requirements.txt && python3 s01_agent_loop/c
 
 ---
 
-## Two tracks
+## Three tracks
 
 | Track | Who it’s for | Code | Write-ups | Status |
 |-------|--------------|------|-----------|--------|
 | **① AgentGuide** | Ship API / RAG / Agent / observability / industry projects in 8 weeks | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/agentguide/`](notes/agentguide/) | `available` |
 | **② Harness** | After track ①, go deep on desktop agents (loop → permissions → shell → memory → MCP → audit) | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | `available` (s01–s24) |
+| **③ AI Engineering** | Build from math/tooling through LLM / agents / production; slices publish per lesson | [`tracks/ai-engineering/`](tracks/ai-engineering/) | [`notes/ai-engineering/`](notes/ai-engineering/) | `in_progress` |
 
-**Suggested path:** Track ① milestones #1–#3 → Week7–8 projects on your resume → Track ② s01 / s04 `--demo`.
+**Suggested path:** Track ① milestones #1–#3 → Week7–8 projects on your resume → Track ② s01 / s04 `--demo`. Track ③ can start at Phase 0 independently (parallel with ①/② is fine).
 
 ---
 
@@ -203,6 +212,7 @@ All 24 chapters: [below](#harness-index) · [tracks/harness/README.md](tracks/ha
 | CS Days 48–51 | Compose: API + Postgres + Prom + Grafana; Locust |
 | Research Days 52–56 | CrewAI + Ollama; fixtures by default; no paid key |
 | Track ② Harness | `pip install -r tracks/harness/requirements.txt`; pure `--demo` needs no key |
+| Track ③ AI Engineering | Per-lesson README; early lessons often check Python / Node / Rust |
 
 Docker / ports / keys for a given day → that directory’s README wins.
 
@@ -214,10 +224,12 @@ Docker / ports / keys for a given day → that directory’s README wins.
 agent-dev-practice/
 ├── tracks/
 │   ├── agentguide/        # Track ①: week01/ … week07/
-│   └── harness/           # Track ②: s01–s24 runnable slices
+│   ├── harness/           # Track ②: s01–s24 runnable slices
+│   └── ai-engineering/    # Track ③: per-phase/lesson slices
 ├── notes/
 │   ├── agentguide/        # Track ① write-ups + indexes (Chinese)
-│   └── learn-workbuddy/   # Track ② write-ups + indexes (Chinese)
+│   ├── learn-workbuddy/   # Track ② write-ups + indexes (Chinese)
+│   └── ai-engineering/    # Track ③ write-ups (Chinese; publish per lesson)
 ├── docs/
 │   ├── TRACKS.md          # Track registry
 │   └── ROADMAP.md         # Track ① 8-week landing notes
@@ -316,12 +328,22 @@ Details: [tracks/harness/README.md](tracks/harness/README.md)
 
 ---
 
+<a id="aie-index"></a>
+
+## Track ③ · AI Engineering (publish per lesson)
+
+Upstream: [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · slices: [tracks/ai-engineering/](tracks/ai-engineering/) · write-ups: [notes/ai-engineering/](notes/ai-engineering/)
+
+Runnable lesson slices publish as lessons are mastered. Phase index: track README. Starting point: Phase 0 · Dev Environment.
+
+---
+
 ## FAQ
 
 <details>
 <summary><strong>Why is code under <code>tracks/</code> instead of root <code>week01/</code>?</strong></summary>
 
-With two tracks, public code lives under `tracks/<name>/` so a third track is easy to add. Track ① is still `week01/`…`week07/`, moved under [`tracks/agentguide/`](tracks/agentguide/).
+With multiple tracks, public code lives under `tracks/<name>/`. Track ① is still `week01/`…`week07/`, moved under [`tracks/agentguide/`](tracks/agentguide/).
 </details>
 
 <details>
@@ -351,17 +373,17 @@ Day4+ installs torch. Close other apps, or sync inside a single day folder. You 
 <details>
 <summary><strong>How far are the tracks?</strong></summary>
 
-Track ①: **Day 1–60 all `available`.** Track ②: **s01–s24 all `available`.**
+Track ①: **Day 1–60 all `available`.** Track ②: **s01–s24 all `available`.** Track ③: **`in_progress`** (slices from Phase 0; see [tracks/ai-engineering/](tracks/ai-engineering/)).
 </details>
 
 ---
 
 ## Contributing
 
-- Broken run → [open an Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose) (track + Day/chapter + environment)
+- Broken run → [open an Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose) (track + Day/chapter/lesson + environment)
 - Docs / code fixes → [CONTRIBUTING.en.md](CONTRIBUTING.en.md)
 
-If this helps, star this repo plus [AgentGuide](https://github.com/adongwanai/AgentGuide) and [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy).
+If this helps, star this repo plus [AgentGuide](https://github.com/adongwanai/AgentGuide), [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy), and [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
 
 ---
 
@@ -369,6 +391,7 @@ If this helps, star this repo plus [AgentGuide](https://github.com/adongwanai/Ag
 
 - Track ① roadmap: [AgentGuide · eng 8-week plan](https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md) ([@adongwanai](https://github.com/adongwanai))
 - Track ② blueprint: [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) (teaching-slice note: [tracks/harness/NOTICE.md](tracks/harness/NOTICE.md))
+- Track ③ curriculum: [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) (teaching-slice note: [tracks/ai-engineering/NOTICE.md](tracks/ai-engineering/NOTICE.md))
 
 ## License
 

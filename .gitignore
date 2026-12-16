@@ -43,3 +43,6 @@ docs/upstream/
 # 本地参考资料，不上传
 learn-workbuddy-main/
 ai-engineering-from-scratch-main/
+
+# 个人博客成稿（对外发布用，不进本仓 Git）
+notes/ai-engineering/blog/

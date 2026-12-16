@@ -1,0 +1,16 @@
+# AI Engineering 轨 · 对外长文
+
+[中文](./README.md) · [English](./README.en.md)
+
+> 阶段③笔记。可跑代码见 [`tracks/ai-engineering/`](../../tracks/ai-engineering/) · 轨登记 [`docs/TRACKS.md`](../../docs/TRACKS.md)  
+> 上游：[AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+
+按 **Phase / 课** 增量发布。学会一课、掌握检查通过并确认文章后，本表补一行 `available`。
+
+## Phase 0 — Setup & Tooling
+
+| 课 | 标题 | 状态 | 长文 | 代码 |
+|----|------|:----:|------|------|
+| 01 | Dev Environment | `available` | [01-dev-environment.md](./p00/01-dev-environment.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) |
+
+完整课程与测验以上游为准。

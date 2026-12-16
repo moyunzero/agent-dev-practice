@@ -1,0 +1,16 @@
+# AI Engineering track · write-ups
+
+[中文](./README.md) · [English](./README.en.md)
+
+> Track ③ notes (Chinese bodies). Runnable slices: [`tracks/ai-engineering/`](../../tracks/ai-engineering/) · Registry: [`docs/TRACKS.md`](../../docs/TRACKS.md)  
+> Upstream: [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+
+Published per mastered lesson. Rows move to `available` after mastery + article confirmation.
+
+## Phase 0 — Setup & Tooling
+
+| # | Title | Status | Write-up | Code |
+|---|-------|:------:|----------|------|
+| 01 | Dev Environment | `available` | [01-dev-environment.md](./p00/01-dev-environment.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) |
+
+Full curriculum and quizzes remain upstream.

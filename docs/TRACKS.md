@@ -9,14 +9,15 @@
 |----|--------|------|----------|----------|-------------------|------|
 | `agentguide` | AgentGuide 开发岗 Day1–60 | ① | [`tracks/agentguide/`](../tracks/agentguide/)（内含 `week01/`…`week07/`） | [`notes/agentguide/`](../notes/agentguide/) | 根目录 `PROGRESS.md` + 各 day `LEARN.md` | `available` |
 | `harness` | WorkBuddy / Harness 深挖 | ② | [`tracks/harness/`](../tracks/harness/) | [`notes/learn-workbuddy/`](../notes/learn-workbuddy/) | `learn-workbuddy-main/`（gitignore） | `available`（s01–s24） |
+| `ai-engineering` | AI Engineering from Scratch | ③ | [`tracks/ai-engineering/`](../tracks/ai-engineering/) | [`notes/ai-engineering/`](../notes/ai-engineering/) | `ai-engineering-from-scratch-main/PROGRESS_AIE.md`（gitignore） | `in_progress` |
 
-## 怎么加第 3 条轨
+## 怎么加新轨
 
 ```text
 1. 本表加一行（id / 公开路径 / 笔记 / 私人进度 / 同步清单）
 2. 建公开代码根（建议 tracks/<id>/）与 notes/<id>/
 3. TEACHING.md「进度落盘」表补一行
-4. 根 README「两条（或多条）学习轨」入口补一行
+4. 根 README「学习轨」入口补一行
 5. 私人跟练目录若不宜公开 → 写入根 .gitignore，只同步可跑切片到 tracks/
 ```
 
@@ -27,6 +28,7 @@
 | 用途 | LEARN、掌握检查、tutor-memory、完整上游副本 | 读者可跑的最小包 + 对外长文 |
 | harness 例 | `learn-workbuddy-main/` | `tracks/harness/s0N_*` + `mini_workbuddy/` |
 | agentguide 例 | 各 day 的 `LEARN.md` | 各 day 目录 + `notes/agentguide/` |
+| ai-engineering 例 | `ai-engineering-from-scratch-main/`（含课级 LEARN） | `tracks/ai-engineering/pXX-*/NN-*/` + `notes/ai-engineering/` |
 
 ## 状态词
 

@@ -173,11 +173,12 @@ learn-workbuddy 轨补充见 `learn-workbuddy-main/STAGE2_TEACHING.md`；**全�
 |------|-------|------------|----------|----------|
 | 阶段① AgentGuide Day | `tracks/agentguide/weekXX/dayYY-*/LEARN.md` | 根目录 `PROGRESS.md` | 可写当日 LEARN「卡点」；跨天先读 PROGRESS | `tracks/agentguide/weekXX/dayYY-*/` |
 | 阶段② harness | `learn-workbuddy-main/<章>/LEARN.md` | `learn-workbuddy-main/PROGRESS_STAGE2.md` | `learn-workbuddy-main/tutor-memory/CURRENT.md` | `tracks/harness/sXX_*/` |
+| 阶段③ ai-engineering | `ai-engineering-from-scratch-main/phases/.../LEARN.md` | `ai-engineering-from-scratch-main/PROGRESS_AIE.md` | `ai-engineering-from-scratch-main/tutor-memory/CURRENT.md` | `tracks/ai-engineering/pXX-*/NN-*/` |
 | **未来新轨** | 该轨约定的 `LEARN.md`（或等价课表） | 该轨 `PROGRESS_*.md`（须在开课首日建好） | 该轨 `tutor-memory/` 或 PROGRESS 内「当前焦点」 | 建议 `tracks/<id>/` |
 
 新开学习项目时：**先改 [TRACKS.md](./TRACKS.md) 加一行**，再补本表 + 根 README 入口，然后开第 1 课。不得只在子目录私自发明另一套带练法而架空本文。
 
-轨道专用补充示例：`learn-workbuddy-main/STAGE2_TEACHING.md`（只写该轨差异，正文硬项以本文为准）。
+轨道专用补充示例：`learn-workbuddy-main/STAGE2_TEACHING.md`、`ai-engineering-from-scratch-main/STAGE3_TEACHING.md`（只写该轨差异，正文硬项以本文为准）。
 
 ---
 

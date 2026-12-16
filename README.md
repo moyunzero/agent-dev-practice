@@ -4,13 +4,14 @@
 
 **按天可跑的 Agent / RAG 跟练仓：有验收命令、有零基础长文，通关带走能写进简历的项目。**
 
-两条学习轨：① 对齐 [AgentGuide](https://github.com/adongwanai/AgentGuide) 开发岗 Day1–60（API → RAG → Agent → 可观测 → 工业项目）；② 对齐 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 的 Harness s01–s24（桌面 Agent 循环 / 权限 / 记忆 / 审计）。阶段①结束时，你会有两套可演示项目：智能客服 RAG + 投研 Multi-Agent。
+三条学习轨：① 对齐 [AgentGuide](https://github.com/adongwanai/AgentGuide) 开发岗 Day1–60（API → RAG → Agent → 可观测 → 工业项目）；② 对齐 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 的 Harness s01–s24（桌面 Agent 循环 / 权限 / 记忆 / 审计）；③ 对齐 [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 全 20 Phase（数学 → LLM → Agent，手撕后再对照生产库）。阶段①结束时，你会有两套可演示项目：智能客服 RAG + 投研 Multi-Agent。
 
 [![Python](https://img.shields.io/badge/Python-3.12+-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![uv](https://img.shields.io/badge/uv-ready-orange)](https://docs.astral.sh/uv/)
 [![Ollama](https://img.shields.io/badge/LLM-Ollama-black)](https://ollama.com/)
 [![Day 1–60](https://img.shields.io/badge/Day_1--60-available-brightgreen)](docs/ROADMAP.md)
 [![Harness s01–s24](https://img.shields.io/badge/Harness-s01--s24-available-brightgreen)](tracks/harness/)
+[![AIEFS 20 Phase](https://img.shields.io/badge/AIEFS-20_Phase-in_progress-yellow)](tracks/ai-engineering/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ```mermaid
@@ -27,12 +28,18 @@ flowchart TB
     H2 --> H3[记忆 / 上下文 / Prompt]
     H3 --> H4[Skills / MCP / 审计]
   end
+  subgraph T3["轨③ AI Engineering · 20 Phase"]
+    direction LR
+    A1[Setup / Math / ML] --> A2[DL / LLM / RAG]
+    A2 --> A3[Tools / Agents / Prod]
+  end
   T1 -.->|通关后再深入| T2
+  T1 -.->|可并行或接续| T3
 ```
 
 | 公开代码 | 对外长文 | 轨登记 |
 |----------|----------|--------|
-| [`tracks/agentguide/`](tracks/agentguide/) · [`tracks/harness/`](tracks/harness/) | [`notes/agentguide/`](notes/agentguide/) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | [`docs/TRACKS.md`](docs/TRACKS.md) |
+| [`tracks/agentguide/`](tracks/agentguide/) · [`tracks/harness/`](tracks/harness/) · [`tracks/ai-engineering/`](tracks/ai-engineering/) | [`notes/agentguide/`](notes/agentguide/) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/) · [`notes/ai-engineering/`](notes/ai-engineering/) | [`docs/TRACKS.md`](docs/TRACKS.md) |
 
 ---
 
@@ -50,6 +57,7 @@ flowchart TB
 |--|----------|------------|
 | 轨① | [AgentGuide](https://github.com/adongwanai/AgentGuide) 开发岗路线 | [`tracks/agentguide/`](tracks/agentguide/) + [`notes/agentguide/`](notes/agentguide/) |
 | 轨② | [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) Harness 课 | [`tracks/harness/`](tracks/harness/) + [`notes/learn-workbuddy/`](notes/learn-workbuddy/) |
+| 轨③ | [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | [`tracks/ai-engineering/`](tracks/ai-engineering/) + [`notes/ai-engineering/`](notes/ai-engineering/) |
 
 > 第 7–8 周共用 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)（AgentGuide 把工业项目与面试合成一块），不是少做一周。
 
@@ -85,14 +93,15 @@ cd tracks/harness && pip install -r requirements.txt && python3 s01_agent_loop/c
 
 ---
 
-## 两条学习轨
+## 三条学习轨
 
 | 轨 | 适合谁 | 代码 | 长文 | 状态 |
 |----|--------|------|------|------|
 | **① AgentGuide** | 按 8 周把 API / RAG / Agent / 可观测 / 工业项目跑通 | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/agentguide/`](notes/agentguide/) | `available` |
 | **② Harness** | 通关后深挖桌面 Agent（loop → 权限 → 壳 → 记忆 → MCP → 审计） | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | `available`（s01–s24） |
+| **③ AI Engineering** | 从环境与数学起手撕到 LLM / Agent / 生产；按课发布可跑切片 | [`tracks/ai-engineering/`](tracks/ai-engineering/) | [`notes/ai-engineering/`](notes/ai-engineering/) | `in_progress` |
 
-**建议路径：** 轨①体验下表 #1–#3 → Week7–8 工业项目写进简历 → 再跑轨② s01 / s04 `--demo`。
+**建议路径：** 轨①体验下表 #1–#3 → Week7–8 工业项目写进简历 → 再跑轨② s01 / s04 `--demo`；轨③可自 Phase 0 起独立跟练（与①②可并行）。
 
 ---
 
@@ -201,6 +210,7 @@ python3 s04_permission_hooks/code.py --demo
 | 工业客服 Day48–51 | Compose：API + Postgres + Prom + Grafana；Locust |
 | 投研 Day52–56 | CrewAI + Ollama；默认 fixture，无付费 Key |
 | 轨② Harness | `pip install -r tracks/harness/requirements.txt`；纯 `--demo` 可不填 Key |
+| 轨③ AI Engineering | 按课目录 README；起步课常含 Python / Node / Rust 校验 |
 
 某天 / 某章要 Docker / 端口 / Key，以**该目录 README**为准。
 
@@ -212,10 +222,12 @@ python3 s04_permission_hooks/code.py --demo
 agent-dev-practice/
 ├── tracks/
 │   ├── agentguide/        # 轨①：week01/ … week07/
-│   └── harness/           # 轨②：s01–s24 可跑切片
+│   ├── harness/           # 轨②：s01–s24 可跑切片
+│   └── ai-engineering/    # 轨③：按 Phase/课增量切片
 ├── notes/
 │   ├── agentguide/        # 轨① 长文：week01/…week07/ + 索引
-│   └── learn-workbuddy/   # 轨② 长文：s01–s24 + 索引
+│   ├── learn-workbuddy/   # 轨② 长文：s01–s24 + 索引
+│   └── ai-engineering/    # 轨③ 长文：按课发布
 ├── docs/
 │   ├── TRACKS.md          # 全仓学习轨登记
 │   └── ROADMAP.md         # 轨① 8 周落地
@@ -314,12 +326,22 @@ agent-dev-practice/
 
 ---
 
+<a id="aie-index"></a>
+
+## 轨③ · AI Engineering（按课发布）
+
+上游：[AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 本仓切片：[tracks/ai-engineering/](tracks/ai-engineering/) · 长文：[notes/ai-engineering/](notes/ai-engineering/)
+
+课级可跑切片随学会进度增量发布；Phase 索引见轨 README。起步目标：Phase 0 · Dev Environment。
+
+---
+
 ## FAQ
 
 <details>
 <summary><strong>为什么代码在 <code>tracks/</code> 下，而不再是根目录 <code>week01/</code>？</strong></summary>
 
-两轨并存后，公开代码统一放在 `tracks/<轨名>/`，方便以后加第 3 条学习轨。轨①仍是原来的 `week01/`…`week07/`，只是挪到了 [`tracks/agentguide/`](tracks/agentguide/)。
+多轨并存后，公开代码统一放在 `tracks/<轨名>/`。轨①仍是原来的 `week01/`…`week07/`，只是挪到了 [`tracks/agentguide/`](tracks/agentguide/)。
 </details>
 
 <details>
@@ -347,19 +369,19 @@ Day4+ 会装 torch。关其它占内存程序，或只进单个 day 目录 sync�
 </details>
 
 <details>
-<summary><strong>8 周主线 / Harness 更新到哪了？</strong></summary>
+<summary><strong>8 周主线 / Harness / AIEFS 更新到哪了？</strong></summary>
 
-轨①：**Day 1–60 全部 `available`。** 轨②：**s01–s24 全部 `available`（收官章已发布）。**
+轨①：**Day 1–60 全部 `available`。** 轨②：**s01–s24 全部 `available`（收官章已发布）。** 轨③：**`in_progress`**（从 Phase 0 起按课发布切片，见 [tracks/ai-engineering/](tracks/ai-engineering/)）。
 </details>
 
 ---
 
 ## 贡献
 
-- 跑不通 → [提 Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose)（写明轨 + Day/章 + 环境）
+- 跑不通 → [提 Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose)（写明轨 + Day/章/课 + 环境）
 - 改教程/代码 → [CONTRIBUTING.md](CONTRIBUTING.md)
 
-觉得有用可以给本仓、[AgentGuide](https://github.com/adongwanai/AgentGuide) 和 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 点个 Star。
+觉得有用可以给本仓、[AgentGuide](https://github.com/adongwanai/AgentGuide)、[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 和 [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 点个 Star。
 
 ---
 
@@ -367,6 +389,7 @@ Day4+ 会装 torch。关其它占内存程序，或只进单个 day 目录 sync�
 
 - 轨①路线：[AgentGuide · 开发岗 8 周计划](https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md)（[@adongwanai](https://github.com/adongwanai)）
 - 轨②蓝图：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)（教学切片说明见 [tracks/harness/NOTICE.md](tracks/harness/NOTICE.md)）
+- 轨③课程：[AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)（教学切片说明见 [tracks/ai-engineering/NOTICE.md](tracks/ai-engineering/NOTICE.md)）
 
 ## License
 
