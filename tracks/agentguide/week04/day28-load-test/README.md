@@ -1,7 +1,7 @@
 # Week 4 / Day 28 — Locust + JMeter 压测
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 Locust 和 JMeter 压测：读懂 QPS、P99](../../../../notes/week04/day28-load-test.md)
+> **长文教程**（可选）：[用 Locust 和 JMeter 压测：读懂 QPS、P99](../../../../notes/agentguide/week04/day28-load-test.md)
 
 ## 今日目标
 

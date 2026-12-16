@@ -1,7 +1,7 @@
 # Week 1 / Day 4 — RAG 向量化与存储
 
 > **状态**：`available`  
-> **长文教程**（可选）：[理解 Embedding 并用 Chroma 构建本地向量索引](../../../../notes/week01/day04-rag-embed-store.md)
+> **长文教程**（可选）：[理解 Embedding 并用 Chroma 构建本地向量索引](../../../../notes/agentguide/week01/day04-rag-embed-store.md)
 
 ## 今日目标
 

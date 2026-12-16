@@ -7,7 +7,7 @@
 
 | id | 公开名 | 阶段 | 公开代码 | 对外笔记 | 私人进度（不上传） | 状态 |
 |----|--------|------|----------|----------|-------------------|------|
-| `agentguide` | AgentGuide 开发岗 Day1–60 | ① | [`tracks/agentguide/`](../tracks/agentguide/)（内含 `week01/`…`week07/`） | [`notes/weekXX/`](../notes/) | 根目录 `PROGRESS.md` + 各 day `LEARN.md` | `available` |
+| `agentguide` | AgentGuide 开发岗 Day1–60 | ① | [`tracks/agentguide/`](../tracks/agentguide/)（内含 `week01/`…`week07/`） | [`notes/agentguide/`](../notes/agentguide/) | 根目录 `PROGRESS.md` + 各 day `LEARN.md` | `available` |
 | `harness` | WorkBuddy / Harness 深挖 | ② | [`tracks/harness/`](../tracks/harness/) | [`notes/learn-workbuddy/`](../notes/learn-workbuddy/) | `learn-workbuddy-main/`（gitignore） | `available`（s01–s24） |
 
 ## 怎么加第 3 条轨
@@ -26,7 +26,7 @@
 |--|-------------------|-------------------|
 | 用途 | LEARN、掌握检查、tutor-memory、完整上游副本 | 读者可跑的最小包 + 对外长文 |
 | harness 例 | `learn-workbuddy-main/` | `tracks/harness/s0N_*` + `mini_workbuddy/` |
-| agentguide 例 | 各 day 的 `LEARN.md` | 各 day 目录 + `notes/weekXX/` |
+| agentguide 例 | 各 day 的 `LEARN.md` | 各 day 目录 + `notes/agentguide/` |
 
 ## 状态词
 

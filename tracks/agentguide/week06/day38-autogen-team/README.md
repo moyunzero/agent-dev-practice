@@ -2,7 +2,7 @@
 
 > **状态**：`available`  
 > **前置**：Day 36–37（`AssistantAgent` / `RoundRobinGroupChat`）  
-> **长文教程**（可选）：[用 AutoGen AgentChat 搭「研究员–程序员–测试员」三人协作小队](../../../../notes/week06/day38-autogen-team.md)
+> **长文教程**（可选）：[用 AutoGen AgentChat 搭「研究员–程序员–测试员」三人协作小队](../../../../notes/agentguide/week06/day38-autogen-team.md)
 
 ## 今日目标
 

@@ -1,7 +1,7 @@
 # Week 6 / Day 36–37 — AutoGen 核心概念（现役 AgentChat）
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用现役 AutoGen AgentChat 跑通可对话 Agent 与轮转群聊](../../../../notes/week06/day36-37-autogen-core.md)
+> **长文教程**（可选）：[用现役 AutoGen AgentChat 跑通可对话 Agent 与轮转群聊](../../../../notes/agentguide/week06/day36-37-autogen-core.md)
 
 ## 今日目标
 

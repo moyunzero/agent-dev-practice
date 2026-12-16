@@ -2,7 +2,7 @@
 
 > **状态**：`available`  
 > **前置**：Day 39–40（Agent / Task / Crew / Process）  
-> **长文教程**（可选）：[用 CrewAI 搭「旅行规划师–本地向导–预订专员」三人小队](../../../../notes/week06/day41-crewai-travel.md)
+> **长文教程**（可选）：[用 CrewAI 搭「旅行规划师–本地向导–预订专员」三人小队](../../../../notes/agentguide/week06/day41-crewai-travel.md)
 
 ## 今日目标
 

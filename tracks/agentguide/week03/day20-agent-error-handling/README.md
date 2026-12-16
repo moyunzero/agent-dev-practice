@@ -1,7 +1,7 @@
 # Week 3 / Day 20 — Agent 错误处理
 
 > **状态**：`available`  
-> **长文教程**（可选）：[给 Agent 工具加韧性：tenacity 重试 + 降级策略](../../../../notes/week03/day20-agent-error-handling.md)
+> **长文教程**（可选）：[给 Agent 工具加韧性：tenacity 重试 + 降级策略](../../../../notes/agentguide/week03/day20-agent-error-handling.md)
 
 ## 今日目标
 

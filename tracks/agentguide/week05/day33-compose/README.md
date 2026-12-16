@@ -1,7 +1,7 @@
 # Week 5 / Day 33 — Docker Compose 应用栈
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 Docker Compose 一键启动 FastAPI + Redis](../../../../notes/week05/day33-compose.md)
+> **长文教程**（可选）：[用 Docker Compose 一键启动 FastAPI + Redis](../../../../notes/agentguide/week05/day33-compose.md)
 
 ## 今日目标
 

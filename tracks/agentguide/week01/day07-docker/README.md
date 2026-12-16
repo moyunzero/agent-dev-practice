@@ -1,7 +1,7 @@
 # Week 1 / Day 7 — Docker 打包 Naive RAG
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 Docker 打包 Naive RAG 文档问答 API](../../../../notes/week01/day07-docker.md)
+> **长文教程**（可选）：[用 Docker 打包 Naive RAG 文档问答 API](../../../../notes/agentguide/week01/day07-docker.md)
 
 ## 今日目标
 

@@ -1,7 +1,7 @@
 # Week 5 / Day 31 — Grafana 可视化
 
 > **状态**：`available`  
-> **长文教程**（可选）：[安装 Grafana 并做一个简单大盘](../../../../notes/week05/day31-grafana.md)
+> **长文教程**（可选）：[安装 Grafana 并做一个简单大盘](../../../../notes/agentguide/week05/day31-grafana.md)
 
 ## 今日目标
 
@@ -50,7 +50,7 @@ docker compose ps
 - http://127.0.0.1:13031 （admin / admin）  
 - Dashboard：http://127.0.0.1:13031/d/day31-day30-fastapi  
 
-实拍对照（文章内嵌）：`notes/week05/assets/day31/` — targets UP / Explore / 四面板大盘。
+实拍对照（文章内嵌）：`notes/agentguide/week05/assets/day31/` — targets UP / Explore / 四面板大盘。
 
 **期望**：targets UP；Explore 有序列；大盘可见 Request rate / latency / error / cache。
 

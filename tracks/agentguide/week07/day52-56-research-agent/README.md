@@ -1,7 +1,7 @@
 # Week 7–8 / Day 52–56 — 项目二：自动化投研 Agent
 
 > **状态**：`available`  
-> **长文教程**：[用 CrewAI 搭自动化投研流水线：搜集 → 财报分析 → 撰写](../../../../notes/week07/day52-56-research-agent.md)
+> **长文教程**：[用 CrewAI 搭自动化投研流水线：搜集 → 财报分析 → 撰写](../../../../notes/agentguide/week07/day52-56-research-agent.md)
 
 ## 今日目标
 

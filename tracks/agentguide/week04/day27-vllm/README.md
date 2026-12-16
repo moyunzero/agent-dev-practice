@@ -1,7 +1,7 @@
 # Week 4 / Day 27 — vLLM-Metal 部署与吞吐
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 vLLM-Metal 部署开源模型并测吞吐](../../../../notes/week04/day27-vllm.md)  
+> **长文教程**（可选）：[用 vLLM-Metal 部署开源模型并测吞吐](../../../../notes/agentguide/week04/day27-vllm.md)  
 > **补充说明**：[`SERVE.md`](SERVE.md) — serve 参数与排障
 
 ## 今日目标

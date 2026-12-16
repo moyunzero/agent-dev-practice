@@ -26,10 +26,10 @@
 
 ## 长文入口
 
-- [智能客服：先查 PostgreSQL，再 FAQ](../../../notes/week07/day43-47-customer-service-rag.md)
-- [客服优化：Compose 整栈、监控与压测](../../../notes/week07/day48-51-customer-service-optimize.md)
-- [投研 Agent：搜集 → 分析 → 撰写](../../../notes/week07/day52-56-research-agent.md)
-- [简历：结构、量化与数字纪律](../../../notes/week07/day57-58-resume.md)
-- [面试：四步骨架与追问](../../../notes/week07/day59-60-interview-mock.md)
+- [智能客服：先查 PostgreSQL，再 FAQ](../../../notes/agentguide/week07/day43-47-customer-service-rag.md)
+- [客服优化：Compose 整栈、监控与压测](../../../notes/agentguide/week07/day48-51-customer-service-optimize.md)
+- [投研 Agent：搜集 → 分析 → 撰写](../../../notes/agentguide/week07/day52-56-research-agent.md)
+- [简历：结构、量化与数字纪律](../../../notes/agentguide/week07/day57-58-resume.md)
+- [面试：四步骨架与追问](../../../notes/agentguide/week07/day59-60-interview-mock.md)
 
 完整 8 周索引见根 [README.md](../../../README.md)。

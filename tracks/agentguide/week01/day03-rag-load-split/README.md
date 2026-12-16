@@ -1,7 +1,7 @@
 # Week 1 / Day 3 — RAG 加载与分割
 
 > **状态**：`available`  
-> **长文教程**（可选）：[掌握 MD/PDF 加载与文本分块策略](../../../../notes/week01/day03-rag-load-split.md)
+> **长文教程**（可选）：[掌握 MD/PDF 加载与文本分块策略](../../../../notes/agentguide/week01/day03-rag-load-split.md)
 
 ## 今日目标
 

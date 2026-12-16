@@ -1,7 +1,7 @@
 # Week 2 / Day 9 — 混合检索与 Rerank
 
 > **状态**：`available`  
-> **长文教程**（可选）：[BM25 + 向量混合检索与 Rerank](../../../../notes/week02/day09-hybrid-rerank.md)
+> **长文教程**（可选）：[BM25 + 向量混合检索与 Rerank](../../../../notes/agentguide/week02/day09-hybrid-rerank.md)
 
 ## 今日目标
 

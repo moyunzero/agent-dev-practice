@@ -1,7 +1,9 @@
 # Harness 轨（阶段②）— WorkBuddy 风格桌面 Agent 工程课
 
+[中文](./README.md) · [English](./README.en.md)
+
 > **状态**：`available`（s01–s24 全章可跑切片已发布）  
-> **轨登记**：[docs/TRACKS.md](../../docs/TRACKS.md) · **上游蓝图**：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)
+> **轨登记**：[docs/TRACKS.md](../../docs/TRACKS.md) · **蓝图**：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)
 
 模型是大脑，Harness 是操作系统。本目录是本仓**可跑切片**：每章一个 `code.py`，默认离线 `--demo`。
 

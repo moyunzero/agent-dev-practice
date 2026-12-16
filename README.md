@@ -1,9 +1,10 @@
 # Agent Dev Practice
 
-**两条可跟学习轨**：① AgentGuide 开发岗 Day1–60；② WorkBuddy 风格 Harness 深挖（s01–s24 可跑）。
+[中文](README.md) · [English](README.en.md)
 
-[AgentGuide](https://github.com/adongwanai/AgentGuide) / [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 告诉你学什么；本仓库给你：**可验收的代码 + 零基础长文**。  
-阶段①带走两套简历级项目（智能客服 RAG + 投研 Multi-Agent）；阶段②看清桌面 Agent 的循环、分发、延迟加载与权限治理。
+**按天可跑的 Agent / RAG 跟练仓：有验收命令、有零基础长文，通关带走能写进简历的项目。**
+
+两条学习轨：① 对齐 [AgentGuide](https://github.com/adongwanai/AgentGuide) 开发岗 Day1–60（API → RAG → Agent → 可观测 → 工业项目）；② 对齐 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 的 Harness s01–s24（桌面 Agent 循环 / 权限 / 记忆 / 审计）。阶段①结束时，你会有两套可演示项目：智能客服 RAG + 投研 Multi-Agent。
 
 [![Python](https://img.shields.io/badge/Python-3.12+-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![uv](https://img.shields.io/badge/uv-ready-orange)](https://docs.astral.sh/uv/)
@@ -12,44 +13,45 @@
 [![Harness s01–s24](https://img.shields.io/badge/Harness-s01--s24-available-brightgreen)](tracks/harness/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> **目录小提示：** 第 7–8 周共用 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)（上游把工业项目与面试合成一块），不是少做一周。  
-> **轨怎么登记：** 见 [`docs/TRACKS.md`](docs/TRACKS.md)（加第 3 条学习轨从这张表开始）。
-
----
-
-## 两条学习轨（先选轨）
-
-| 轨 | 适合谁 | 公开代码 | 长文 | 状态 |
-|----|--------|----------|------|------|
-| **① AgentGuide** | 按 8 周把 API / RAG / Agent / 可观测 / 工业项目跑通 | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/weekXX/`](notes/) | `available` |
-| **② Harness** | 通关后深挖桌面 Agent 工程（loop → 权限 → 壳 → Sidecar → Session → 路由 → JSONL → Memory → 大输出外置 → 上下文压缩 → Prompt 组装 → Skills → MCP → Experts → Visualizer → Result Presentation → SQLite Database → Automation Scheduler → Audit & Sandbox → Comprehensive） | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | `available`（s01–s24） |
-
-```bash
-# 阶段①：最小 API
-cd tracks/agentguide/week01/day01-fastapi-hello && uv sync && uv run uvicorn main:app --reload --port 8000
-
-# 阶段②：离线 Harness demo（无 Key）
-cd tracks/harness && pip install -r requirements.txt && python3 s01_agent_loop/code.py --demo
+```mermaid
+flowchart TB
+  subgraph T1["轨① AgentGuide · 8 周"]
+    direction LR
+    W12[Week1–2<br/>API + RAG] --> W34[Week3–4<br/>Agent + 性能]
+    W34 --> W56[Week5–6<br/>可观测 + Multi-Agent]
+    W56 --> W78[Week7–8<br/>客服 / 投研 / 简历 / Mock]
+  end
+  subgraph T2["轨② Harness · 24 章"]
+    direction LR
+    H1[Loop / 工具 / 权限] --> H2[壳 / Sidecar / Session]
+    H2 --> H3[记忆 / 上下文 / Prompt]
+    H3 --> H4[Skills / MCP / 审计]
+  end
+  T1 -.->|通关后再深入| T2
 ```
 
+| 公开代码 | 对外长文 | 轨登记 |
+|----------|----------|--------|
+| [`tracks/agentguide/`](tracks/agentguide/) · [`tracks/harness/`](tracks/harness/) | [`notes/agentguide/`](notes/agentguide/) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | [`docs/TRACKS.md`](docs/TRACKS.md) |
+
 ---
 
-## 本仓解决什么问题
+## 你是不是也被这些卡住了
 
-| 常见卡点 | 这里怎么处理 |
-|----------|--------------|
-| 路线很长，不知道从哪动手 | `tracks/` 分轨；每天/每章独立目录 + 可抄验收命令 |
-| 教程只讲概念，没有验收 | README：**文件说明 → 推荐顺序 → 验收命令** |
-| 工业项目缺可写进简历的证据 | 客服有 Locust QPS/P99 + Compose 监控；投研有三人 Crew + 中间产出 |
-| 面试不会讲系统设计 | Day59–60：四步骨架 + 追问卡 + Mock 复盘 |
-| 会调 API Agent，不懂桌面 Harness | 轨②：loop → 分发 → 延迟加载 → 权限 → 三进程壳（`--demo` 可离线） |
+- 路线很长，收藏了一堆星标仓库，**不知道明天打开哪个目录敲命令**
+- 教程讲完概念就结束，**没有可抄的验收命令**，不知道自己算不算学会
+- 做过 chatbot / 调过 API，一到桌面 Agent 就懵：**会话常驻、工具爆炸、权限、sidecar** 从哪下手
+- 工业项目写进简历只有「用了 LangChain」，**缺 QPS / P99 / Compose 监控这类证据**
+- 面试问系统设计，**讲不清 Agent 四步骨架和追问**
 
-**和上游的分工**
+本仓按天 / 按章拆目录：每个目录 README 写清**文件说明 → 推荐顺序 → 验收命令**；轨①默认 Ollama，轨② `--demo` 可离线。
 
-| | 上游路线 | 本仓库 |
-|--|----------|--------|
-| 轨① | [AgentGuide](https://github.com/adongwanai/AgentGuide)：学什么 / 面试地图 | [`tracks/agentguide/`](tracks/agentguide/) + [`notes/weekXX/`](notes/) |
-| 轨② | [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)：Harness 蓝图 | [`tracks/harness/`](tracks/harness/) + [`notes/learn-workbuddy/`](notes/learn-workbuddy/) |
+| | 学习地图 | 本仓库配套 |
+|--|----------|------------|
+| 轨① | [AgentGuide](https://github.com/adongwanai/AgentGuide) 开发岗路线 | [`tracks/agentguide/`](tracks/agentguide/) + [`notes/agentguide/`](notes/agentguide/) |
+| 轨② | [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) Harness 课 | [`tracks/harness/`](tracks/harness/) + [`notes/learn-workbuddy/`](notes/learn-workbuddy/) |
+
+> 第 7–8 周共用 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)（AgentGuide 把工业项目与面试合成一块），不是少做一周。
 
 ---
 
@@ -73,13 +75,30 @@ curl -s http://127.0.0.1:8000/chat \
   -d '{"prompt":"用一句话介绍 FastAPI","provider":"ollama","temperature":0}'
 ```
 
-Swagger：[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) · 教程：[Day1 长文](notes/week01/day01-fastapi.md)
+Swagger：[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) · 教程：[Day1 长文](notes/agentguide/week01/day01-fastapi.md)
+
+只要离线看桌面 Agent 循环（无 Key）：
+
+```bash
+cd tracks/harness && pip install -r requirements.txt && python3 s01_agent_loop/code.py --demo
+```
 
 ---
 
-## 推荐体验（先跑这几个建立体感）
+## 两条学习轨
 
-### 轨① AgentGuide
+| 轨 | 适合谁 | 代码 | 长文 | 状态 |
+|----|--------|------|------|------|
+| **① AgentGuide** | 按 8 周把 API / RAG / Agent / 可观测 / 工业项目跑通 | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/agentguide/`](notes/agentguide/) | `available` |
+| **② Harness** | 通关后深挖桌面 Agent（loop → 权限 → 壳 → 记忆 → MCP → 审计） | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) | `available`（s01–s24） |
+
+**建议路径：** 轨①体验下表 #1–#3 → Week7–8 工业项目写进简历 → 再跑轨② s01 / s04 `--demo`。
+
+---
+
+## 推荐体验（先建立体感）
+
+### 轨① · 五个里程碑
 
 | # | 体验 | 你会看到 | 入口 |
 |:-:|------|----------|------|
@@ -98,9 +117,10 @@ curl -s -X POST http://127.0.0.1:8002/ask \
   -d '{"question":"chunk_overlap 是干什么的？"}'
 ```
 
-收官文档：[简历怎么写量化](notes/week07/day57-58-resume.md) · [系统设计怎么口述](notes/week07/day59-60-interview-mock.md)
+收官文档：[简历怎么写量化](notes/agentguide/week07/day57-58-resume.md) · [系统设计怎么口述](notes/agentguide/week07/day59-60-interview-mock.md)  
+完整 Day 表：[下方索引](#day-index) · 周细则：[docs/ROADMAP.md](docs/ROADMAP.md)
 
-### 轨② Harness（建议通关轨①后再深入）
+### 轨② · 五个切入点（建议通关轨①后）
 
 | # | 体验 | 你会看到 | 入口 |
 |:-:|------|----------|------|
@@ -108,65 +128,20 @@ curl -s -X POST http://127.0.0.1:8002/ask \
 | B | **Permission & Hooks** | 决策 → 审批 → 执行三岗 | [s04](tracks/harness/s04_permission_hooks/) |
 | C | **Electron Shell** | Main / Renderer / Preload + IPC | [s05](tracks/harness/s05_electron_shell/) |
 | D | **Sidecar Server** | 宿主 + JSON-RPC + RingBuffer | [s06](tracks/harness/s06_sidecar_server/) |
-| E | **Session Management** | Record vs Process；create/resume/close | [s07](tracks/harness/s07_session_management/) |
-| F | **Model Routing** | lite/default/craft；CostTracker；Selector zero-tool | [s08](tracks/harness/s08_model_routing/) |
-| G | **JSONL Transcript** | 证据只追加；replay 派生状态；损坏边界 | [s09](tracks/harness/s09_jsonl_transcript/) |
-| H | **Workspace Memory** | daily 追加；蒸馏门槛；冲突人判；确认在内存 | [s10](tracks/harness/s10_workspace_memory/) |
-| I | **User Memory** | Profile / Preference；JSON 真相；过期与墓碑 | [s11](tracks/harness/s11_user_memory/) |
-| J | **Remote Memory** | Stored vs Recall；五阶段召回；撤回两视图 | [s12](tracks/harness/s12_cloud_memory/) |
-| K | **Output Externalization** | 大输出落盘；指针进 Prompt；缺页按需读 | [s13](tracks/harness/s13_output_externalization/) |
-| L | **Context Compact** | 四层压缩；Durable 旁路；pointer 五态 | [s14](tracks/harness/s14_context_compact/) |
-| M | **Prompt Assembly** | 选择→装箱→组装；双日志；authority | [s15](tracks/harness/s15_prompt_assembly/) |
-| N | **Skills System** | 目录先列、按需展开；权限请求≠授权 | [s16](tracks/harness/s16_skills_system/) |
-| O | **MCP Connectors** | 标准协议；Trust ∩ Grant；延迟工具双重检查 | [s17](tracks/harness/s17_mcp_connectors/) |
-| P | **Experts System** | 领域专家整包；叠加专长不盖身份证 | [s18](tracks/harness/s18_experts_system/) |
-| Q | **Visualizer** | SVG/HTML widget；read_me → show_widget | [s19](tracks/harness/s19_visualizer/) |
-| R | **Result Presentation** | present_files；首项自动打开；artifact cards | [s20](tracks/harness/s20_result_presentation/) |
-| S | **SQLite Database** | WAL；7 表；JSONL vs SQLite；软删除；用量追踪 | [s21](tracks/harness/s21_sqlite_database/) |
-| T | **Automation Scheduler** | RRULE 与 next_run；到期三条件；执行留痕；恢复后时刻变化 | [s22](tracks/harness/s22_automation_scheduler/) |
-| U | **Audit & Sandbox** | SHA256 哈希链；链外锚点防删尾；命令分级与路径边界；macOS 三层沙盒 | [s23](tracks/harness/s23_audit_sandbox/) |
-| V | **Comprehensive** | 24 课收束；S12→S15→S14 契约；重启回放与重试幂等 | [s24](tracks/harness/s24_comprehensive/) |
+| E | **Audit & Sandbox** | 哈希链审计 + 命令沙盒边界 | [s23](tracks/harness/s23_audit_sandbox/) |
 
 ```bash
 cd tracks/harness
 pip install -r requirements.txt
 python3 s01_agent_loop/code.py --demo
 python3 s04_permission_hooks/code.py --demo
-python3 s05_electron_shell/code.py --demo
-python3 s06_sidecar_server/code.py --demo
-python3 s07_session_management/code.py --demo
-python3 s08_model_routing/code.py --demo
-python3 s09_jsonl_transcript/code.py --demo
-python3 s10_workspace_memory/code.py --demo
-python3 s11_user_memory/code.py --demo
-python3 s12_cloud_memory/code.py --demo
-python3 s13_output_externalization/code.py --demo
-python3 s14_context_compact/code.py --demo
-python3 s15_prompt_assembly/code.py --demo
-python3 s16_skills_system/code.py --demo
-python3 s17_mcp_connectors/code.py --demo
-python3 s18_experts_system/code.py --demo
-python3 s19_visualizer/code.py --demo
-python3 s20_result_presentation/code.py --demo
-python3 s21_sqlite_database/code.py --demo
-python3 s22_automation_scheduler/code.py --demo
-python3 s23_audit_sandbox/code.py --demo
-python3 s24_comprehensive/code.py --demo
-python3 s24_comprehensive/code.py --walkthrough
 ```
 
-长文索引：[notes/learn-workbuddy](notes/learn-workbuddy/) · 轨说明：[tracks/harness](tracks/harness/)
+完整 24 章：[下方索引](#harness-index) · [tracks/harness/README.md](tracks/harness/README.md) · [notes/learn-workbuddy](notes/learn-workbuddy/)
 
 ---
 
 ## 8 周你将走上的路
-
-```mermaid
-flowchart LR
-  A[Week1–2<br/>API + RAG] --> B[Week3–4<br/>Agent + 性能]
-  B --> C[Week5–6<br/>可观测 + Multi-Agent]
-  C --> D[Week7–8<br/>客服 / 投研 / 简历 / Mock]
-```
 
 | 周 | 主题 | 状态 | 结束时能演示 |
 |:--:|------|:----:|--------------|
@@ -178,8 +153,6 @@ flowchart LR
 | 6 | Multi-Agent | `available` | AutoGen + CrewAI → [week06](tracks/agentguide/week06/README.md) |
 | 7–8 | 工业项目 + 面试 | `available` | 客服 · 投研 · 简历 · Mock → [week07](tracks/agentguide/week07/README.md) |
 
-落地细则：[docs/ROADMAP.md](docs/ROADMAP.md)
-
 ---
 
 ## 关键特性
@@ -189,7 +162,7 @@ flowchart LR
 - **验收可抄**：README 写清文件说明、推荐顺序、curl / compose / `--demo` 命令
 - **本地优先**：轨①默认 Ollama；轨②默认无 Key demo；付费 API 可选
 - **长文自洽**：[`notes/`](notes/) 名词表 + 代码 + 坑 + 边界，可单独转发
-- **对齐上游**：轨①跟 [AgentGuide](https://github.com/adongwanai/AgentGuide)；轨②跟 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)（教学切片，见 [NOTICE](tracks/harness/NOTICE.md)）
+- **路线可对上**：轨①跟 [AgentGuide](https://github.com/adongwanai/AgentGuide)；轨②跟 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)（教学切片，见 [NOTICE](tracks/harness/NOTICE.md)）
 
 ---
 
@@ -241,65 +214,72 @@ agent-dev-practice/
 │   ├── agentguide/        # 轨①：week01/ … week07/
 │   └── harness/           # 轨②：s01–s24 可跑切片
 ├── notes/
-│   ├── weekXX/            # 轨① 长文
-│   └── learn-workbuddy/   # 轨② 长文
+│   ├── agentguide/        # 轨① 长文：week01/…week07/ + 索引
+│   └── learn-workbuddy/   # 轨② 长文：s01–s24 + 索引
 ├── docs/
 │   ├── TRACKS.md          # 全仓学习轨登记
 │   └── ROADMAP.md         # 轨① 8 周落地
 ├── CONTRIBUTING.md
-└── README.md
+├── README.md              # 中文
+└── README.en.md           # English
 ```
 
 ---
 
+<a id="day-index"></a>
+
 ## 轨① · Day 1–60 完整索引
+
+按周浏览也可：[notes/agentguide/](notes/agentguide/)
 
 | Day | 主题 | 代码 | 教程 |
 |:---:|------|------|------|
-| 1 | FastAPI 最小 API | [day01](tracks/agentguide/week01/day01-fastapi-hello/) | [📖](notes/week01/day01-fastapi.md) |
-| 2 | LangChain LCEL + Memory | [day02](tracks/agentguide/week01/day02-langchain-lcel/) | [📖](notes/week01/day02-langchain-lcel.md) |
-| 3 | 文档加载 + 分块 | [day03](tracks/agentguide/week01/day03-rag-load-split/) | [📖](notes/week01/day03-rag-load-split.md) |
-| 4 | Embedding + Chroma | [day04](tracks/agentguide/week01/day04-rag-embed-store/) | [📖](notes/week01/day04-rag-embed-store.md) |
-| 5–6 | Naive RAG API | [day05-06](tracks/agentguide/week01/day05-06-naive-rag/) | [📖](notes/week01/day05-06-naive-rag.md) |
-| 7 | Docker 打包 | [day07](tracks/agentguide/week01/day07-docker/) | [📖](notes/week01/day07-docker.md) |
-| 8 | Query Transformation | [day08](tracks/agentguide/week02/day08-query-transform/) | [📖](notes/week02/day08-query-transform.md) |
-| 9 | 混合检索 + Rerank | [day09](tracks/agentguide/week02/day09-hybrid-rerank/) | [📖](notes/week02/day09-hybrid-rerank.md) |
-| 10–11 | RAGAs 评估 | [day10-11](tracks/agentguide/week02/day10-11-ragas-eval/) | [📖](notes/week02/day10-11-ragas-eval.md) |
-| 12 | Milvus | [day12](tracks/agentguide/week02/day12-milvus/) | [📖](notes/week02/day12-milvus.md) |
-| 13 | 复杂 PDF | [day13](tracks/agentguide/week02/day13-unstructured-pdf/) | [📖](notes/week02/day13-unstructured-pdf.md) |
-| 14 | 周度 RAG 升级 | [day14](tracks/agentguide/week02/day14-rag-upgrade/) | [📖](notes/week02/day14-rag-upgrade.md) |
-| 15 | ReAct Agent | [day15](tracks/agentguide/week03/day15-react-agent/) | [📖](notes/week03/day15-react-agent.md) |
-| 16 | 自定义天气工具 | [day16](tracks/agentguide/week03/day16-custom-weather-tool/) | [📖](notes/week03/day16-custom-weather-tool.md) |
-| 17 | SQL Agent | [day17](tracks/agentguide/week03/day17-sql-agent/) | [📖](notes/week03/day17-sql-agent.md) |
-| 18 | Function Calling | [day18](tracks/agentguide/week03/day18-function-calling/) | [📖](notes/week03/day18-function-calling.md) |
-| 19 | Agent Memory | [day19](tracks/agentguide/week03/day19-agent-memory/) | [📖](notes/week03/day19-agent-memory.md) |
-| 20 | Agent 错误处理 | [day20](tracks/agentguide/week03/day20-agent-error-handling/) | [📖](notes/week03/day20-agent-error-handling.md) |
-| 21 | 研究助手 Agent | [day21](tracks/agentguide/week03/day21-research-assistant/) | [📖](notes/week03/day21-research-assistant.md) |
-| 22 | 性能画像 | [day22](tracks/agentguide/week04/day22-perf-profile/) | [📖](notes/week04/day22-perf-profile.md) |
-| 23 | Redis 缓存 | [day23](tracks/agentguide/week04/day23-redis-cache/) | [📖](notes/week04/day23-redis-cache.md) |
-| 24–25 | 异步处理 | [day24-25](tracks/agentguide/week04/day24-25-async/) | [📖](notes/week04/day24-25-async.md) |
-| 26 | 批处理 | [day26](tracks/agentguide/week04/day26-batching/) | [📖](notes/week04/day26-batching.md) |
-| 27 | vLLM-Metal | [day27](tracks/agentguide/week04/day27-vllm/) | [📖](notes/week04/day27-vllm.md) |
-| 28 | Locust / JMeter | [day28](tracks/agentguide/week04/day28-load-test/) | [📖](notes/week04/day28-load-test.md) |
-| 29 | LangSmith | [day29](tracks/agentguide/week05/day29-tracing/) | [📖](notes/week05/day29-tracing.md) |
-| 30 | Prometheus | [day30](tracks/agentguide/week05/day30-prometheus/) | [📖](notes/week05/day30-prometheus.md) |
-| 31 | Grafana | [day31](tracks/agentguide/week05/day31-grafana/) | [📖](notes/week05/day31-grafana.md) |
-| 32 | Dockerfile | [day32](tracks/agentguide/week05/day32-docker/) | [📖](notes/week05/day32-docker.md) |
-| 33 | Compose + Redis | [day33](tracks/agentguide/week05/day33-compose/) | [📖](notes/week05/day33-compose.md) |
-| 34 | JSON 日志 | [day34](tracks/agentguide/week05/day34-logging/) | [📖](notes/week05/day34-logging.md) |
-| 35 | 故障演练 | [day35](tracks/agentguide/week05/day35-incident/) | [📖](notes/week05/day35-incident.md) |
-| 36–37 | AutoGen 核心 | [day36-37](tracks/agentguide/week06/day36-37-autogen-core/) | [📖](notes/week06/day36-37-autogen-core.md) |
-| 38 | AutoGen 三人实战 | [day38](tracks/agentguide/week06/day38-autogen-team/) | [📖](notes/week06/day38-autogen-team.md) |
-| 39–40 | CrewAI 核心 | [day39-40](tracks/agentguide/week06/day39-40-crewai-core/) | [📖](notes/week06/day39-40-crewai-core.md) |
-| 41 | CrewAI 旅行实战 | [day41](tracks/agentguide/week06/day41-crewai-travel/) | [📖](notes/week06/day41-crewai-travel.md) |
-| 42 | 框架对比 | [day42](tracks/agentguide/week06/day42-framework-compare/) | [📖](notes/week06/day42-framework-compare.md) |
-| 43–47 | 智能客服 RAG | [day43-47](tracks/agentguide/week07/day43-47-customer-service-rag/) | [📖](notes/week07/day43-47-customer-service-rag.md) |
-| 48–51 | 客服优化与部署 | [day48-51](tracks/agentguide/week07/day48-51-customer-service-optimize/) | [📖](notes/week07/day48-51-customer-service-optimize.md) |
-| 52–56 | 投研 Agent | [day52-56](tracks/agentguide/week07/day52-56-research-agent/) | [📖](notes/week07/day52-56-research-agent.md) |
-| 57–58 | 简历与项目总结 | [day57-58](tracks/agentguide/week07/day57-58-resume/) | [📖](notes/week07/day57-58-resume.md) |
-| 59–60 | 系统设计 Mock | [day59-60](tracks/agentguide/week07/day59-60-interview-mock/) | [📖](notes/week07/day59-60-interview-mock.md) |
+| 1 | FastAPI 最小 API | [day01](tracks/agentguide/week01/day01-fastapi-hello/) | [📖](notes/agentguide/week01/day01-fastapi.md) |
+| 2 | LangChain LCEL + Memory | [day02](tracks/agentguide/week01/day02-langchain-lcel/) | [📖](notes/agentguide/week01/day02-langchain-lcel.md) |
+| 3 | 文档加载 + 分块 | [day03](tracks/agentguide/week01/day03-rag-load-split/) | [📖](notes/agentguide/week01/day03-rag-load-split.md) |
+| 4 | Embedding + Chroma | [day04](tracks/agentguide/week01/day04-rag-embed-store/) | [📖](notes/agentguide/week01/day04-rag-embed-store.md) |
+| 5–6 | Naive RAG API | [day05-06](tracks/agentguide/week01/day05-06-naive-rag/) | [📖](notes/agentguide/week01/day05-06-naive-rag.md) |
+| 7 | Docker 打包 | [day07](tracks/agentguide/week01/day07-docker/) | [📖](notes/agentguide/week01/day07-docker.md) |
+| 8 | Query Transformation | [day08](tracks/agentguide/week02/day08-query-transform/) | [📖](notes/agentguide/week02/day08-query-transform.md) |
+| 9 | 混合检索 + Rerank | [day09](tracks/agentguide/week02/day09-hybrid-rerank/) | [📖](notes/agentguide/week02/day09-hybrid-rerank.md) |
+| 10–11 | RAGAs 评估 | [day10-11](tracks/agentguide/week02/day10-11-ragas-eval/) | [📖](notes/agentguide/week02/day10-11-ragas-eval.md) |
+| 12 | Milvus | [day12](tracks/agentguide/week02/day12-milvus/) | [📖](notes/agentguide/week02/day12-milvus.md) |
+| 13 | 复杂 PDF | [day13](tracks/agentguide/week02/day13-unstructured-pdf/) | [📖](notes/agentguide/week02/day13-unstructured-pdf.md) |
+| 14 | 周度 RAG 升级 | [day14](tracks/agentguide/week02/day14-rag-upgrade/) | [📖](notes/agentguide/week02/day14-rag-upgrade.md) |
+| 15 | ReAct Agent | [day15](tracks/agentguide/week03/day15-react-agent/) | [📖](notes/agentguide/week03/day15-react-agent.md) |
+| 16 | 自定义天气工具 | [day16](tracks/agentguide/week03/day16-custom-weather-tool/) | [📖](notes/agentguide/week03/day16-custom-weather-tool.md) |
+| 17 | SQL Agent | [day17](tracks/agentguide/week03/day17-sql-agent/) | [📖](notes/agentguide/week03/day17-sql-agent.md) |
+| 18 | Function Calling | [day18](tracks/agentguide/week03/day18-function-calling/) | [📖](notes/agentguide/week03/day18-function-calling.md) |
+| 19 | Agent Memory | [day19](tracks/agentguide/week03/day19-agent-memory/) | [📖](notes/agentguide/week03/day19-agent-memory.md) |
+| 20 | Agent 错误处理 | [day20](tracks/agentguide/week03/day20-agent-error-handling/) | [📖](notes/agentguide/week03/day20-agent-error-handling.md) |
+| 21 | 研究助手 Agent | [day21](tracks/agentguide/week03/day21-research-assistant/) | [📖](notes/agentguide/week03/day21-research-assistant.md) |
+| 22 | 性能画像 | [day22](tracks/agentguide/week04/day22-perf-profile/) | [📖](notes/agentguide/week04/day22-perf-profile.md) |
+| 23 | Redis 缓存 | [day23](tracks/agentguide/week04/day23-redis-cache/) | [📖](notes/agentguide/week04/day23-redis-cache.md) |
+| 24–25 | 异步处理 | [day24-25](tracks/agentguide/week04/day24-25-async/) | [📖](notes/agentguide/week04/day24-25-async.md) |
+| 26 | 批处理 | [day26](tracks/agentguide/week04/day26-batching/) | [📖](notes/agentguide/week04/day26-batching.md) |
+| 27 | vLLM-Metal | [day27](tracks/agentguide/week04/day27-vllm/) | [📖](notes/agentguide/week04/day27-vllm.md) |
+| 28 | Locust / JMeter | [day28](tracks/agentguide/week04/day28-load-test/) | [📖](notes/agentguide/week04/day28-load-test.md) |
+| 29 | LangSmith | [day29](tracks/agentguide/week05/day29-tracing/) | [📖](notes/agentguide/week05/day29-tracing.md) |
+| 30 | Prometheus | [day30](tracks/agentguide/week05/day30-prometheus/) | [📖](notes/agentguide/week05/day30-prometheus.md) |
+| 31 | Grafana | [day31](tracks/agentguide/week05/day31-grafana/) | [📖](notes/agentguide/week05/day31-grafana.md) |
+| 32 | Dockerfile | [day32](tracks/agentguide/week05/day32-docker/) | [📖](notes/agentguide/week05/day32-docker.md) |
+| 33 | Compose + Redis | [day33](tracks/agentguide/week05/day33-compose/) | [📖](notes/agentguide/week05/day33-compose.md) |
+| 34 | JSON 日志 | [day34](tracks/agentguide/week05/day34-logging/) | [📖](notes/agentguide/week05/day34-logging.md) |
+| 35 | 故障演练 | [day35](tracks/agentguide/week05/day35-incident/) | [📖](notes/agentguide/week05/day35-incident.md) |
+| 36–37 | AutoGen 核心 | [day36-37](tracks/agentguide/week06/day36-37-autogen-core/) | [📖](notes/agentguide/week06/day36-37-autogen-core.md) |
+| 38 | AutoGen 三人实战 | [day38](tracks/agentguide/week06/day38-autogen-team/) | [📖](notes/agentguide/week06/day38-autogen-team.md) |
+| 39–40 | CrewAI 核心 | [day39-40](tracks/agentguide/week06/day39-40-crewai-core/) | [📖](notes/agentguide/week06/day39-40-crewai-core.md) |
+| 41 | CrewAI 旅行实战 | [day41](tracks/agentguide/week06/day41-crewai-travel/) | [📖](notes/agentguide/week06/day41-crewai-travel.md) |
+| 42 | 框架对比 | [day42](tracks/agentguide/week06/day42-framework-compare/) | [📖](notes/agentguide/week06/day42-framework-compare.md) |
+| 43–47 | 智能客服 RAG | [day43-47](tracks/agentguide/week07/day43-47-customer-service-rag/) | [📖](notes/agentguide/week07/day43-47-customer-service-rag.md) |
+| 48–51 | 客服优化与部署 | [day48-51](tracks/agentguide/week07/day48-51-customer-service-optimize/) | [📖](notes/agentguide/week07/day48-51-customer-service-optimize.md) |
+| 52–56 | 投研 Agent | [day52-56](tracks/agentguide/week07/day52-56-research-agent/) | [📖](notes/agentguide/week07/day52-56-research-agent.md) |
+| 57–58 | 简历与项目总结 | [day57-58](tracks/agentguide/week07/day57-58-resume/) | [📖](notes/agentguide/week07/day57-58-resume.md) |
+| 59–60 | 系统设计 Mock | [day59-60](tracks/agentguide/week07/day59-60-interview-mock/) | [📖](notes/agentguide/week07/day59-60-interview-mock.md) |
 
 ---
+
+<a id="harness-index"></a>
 
 ## 轨② · Harness 章节（已发布）
 
@@ -345,7 +325,7 @@ agent-dev-practice/
 <details>
 <summary><strong>为什么是 8 周，文件夹却只有 week01–week07？</strong></summary>
 
-上游第 7–8 周是一块（工业项目 + 面试）。本仓放在 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)，不另建空的 `week08/`。
+AgentGuide 第 7–8 周是一块（工业项目 + 面试）。本仓放在 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)，不另建空的 `week08/`。
 </details>
 
 <details>
@@ -380,8 +360,6 @@ Day4+ 会装 torch。关其它占内存程序，或只进单个 day 目录 sync�
 - 改教程/代码 → [CONTRIBUTING.md](CONTRIBUTING.md)
 
 觉得有用可以给本仓、[AgentGuide](https://github.com/adongwanai/AgentGuide) 和 [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 点个 Star。
-
-**建议路径：** 轨①体验 #1–#3 → Week7–8 工业项目写进简历 → 再跑轨② s01 / s04 `--demo`。
 
 ---
 

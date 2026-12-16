@@ -2,7 +2,7 @@
 
 - ID：`concept-{slug}`
 - 首次出现：Week {WW} Day {DD}
-- 相关日记：`notes/week{WW}/day{DD}-*.md`
+- 相关日记：`notes/agentguide/week{WW}/day{DD}-*.md`
 
 ## 一句话
 

@@ -2,7 +2,7 @@
 
 > **状态**：`available`  
 > **前置**：Day 36–41（AutoGen + CrewAI 已动手）  
-> **长文教程**（可选）：[AutoGen 还是 CrewAI：用「开会 vs 流水线」做选型](../../../../notes/week06/day42-framework-compare.md)
+> **长文教程**（可选）：[AutoGen 还是 CrewAI：用「开会 vs 流水线」做选型](../../../../notes/agentguide/week06/day42-framework-compare.md)
 
 ## 今日目标
 

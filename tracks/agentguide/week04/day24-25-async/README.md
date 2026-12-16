@@ -1,7 +1,7 @@
 # Week 4 / Day 24–25 — 异步处理
 
 > **状态**：`available`  
-> **长文教程**（可选）：[把 I/O 密集调用改成异步](../../../../notes/week04/day24-25-async.md)
+> **长文教程**（可选）：[把 I/O 密集调用改成异步](../../../../notes/agentguide/week04/day24-25-async.md)
 
 ## 今日目标
 

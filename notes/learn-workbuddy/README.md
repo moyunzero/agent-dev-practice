@@ -1,5 +1,7 @@
 # Harness 轨 · 对外长文
 
+[中文](./README.md) · [English](./README.en.md)
+
 > 阶段②笔记。可跑代码见 [`tracks/harness/`](../../tracks/harness/) · 轨登记 [`docs/TRACKS.md`](../../docs/TRACKS.md)
 
 | 章 | 标题 | 状态 | 长文 | 代码 |
@@ -29,4 +31,4 @@
 | s23 | Audit & Sandbox | `available` | [s23-audit-sandbox.md](./s23-audit-sandbox.md) | [tracks](../../tracks/harness/s23_audit_sandbox/) |
 | s24 | Comprehensive | `available` | [s24-comprehensive.md](./s24-comprehensive.md) | [tracks](../../tracks/harness/s24_comprehensive/) |
 
-上游完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。
+完整课程：[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)。

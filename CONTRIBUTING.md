@@ -1,10 +1,12 @@
 # Contributing
 
+[中文](CONTRIBUTING.md) · [English](CONTRIBUTING.en.md)
+
 感谢关注 **Agent Dev Practice**。本仓是两条学习轨的动手配套，欢迎 Issue 与 PR：
 
 | 轨 | 上游 | 公开代码 | 长文 |
 |----|------|----------|------|
-| ① AgentGuide | [AgentGuide 开发岗](https://github.com/adongwanai/AgentGuide) | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/weekXX/`](notes/) |
+| ① AgentGuide | [AgentGuide 开发岗](https://github.com/adongwanai/AgentGuide) | [`tracks/agentguide/`](tracks/agentguide/) | [`notes/agentguide/`](notes/agentguide/) |
 | ② Harness | [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) | [`tracks/harness/`](tracks/harness/) | [`notes/learn-workbuddy/`](notes/learn-workbuddy/) |
 
 轨登记见 [`docs/TRACKS.md`](docs/TRACKS.md)。
@@ -26,7 +28,7 @@
 1. Fork 本仓库，从 `main` 拉分支  
 2. 改动范围尽量**单日 / 单章目录**或**单篇 notes**，避免大范围格式化  
 3. 若改验收命令，请同步对应长文里的相同步骤：  
-   - 轨① → `notes/weekXX/dayYY-*.md`  
+   - 轨① → `notes/agentguide/weekXX/dayYY-*.md`  
    - 轨② → `notes/learn-workbuddy/sXX-*.md`  
 4. PR 描述写明：哪一轨、哪 Day/章、复现步骤、验证方式  
 
@@ -42,13 +44,13 @@
 - 补充「常见问题」与边界说明  
 - 改进某 day / 某章的验收命令可读性  
 - 轨②：补齐 s05+ 公开切片（需与上游 clean-room / NOTICE 一致）  
-- 英文 README 摘要（可选，欢迎单独 PR）  
+- 长文 `notes/` 的英文译本（欢迎按篇单独 PR；入口索引已有 `README.en.md`）  
 
 ## 维护者说明（本地）
 
 完成新 day / 新章后，须**主动同步**公开文档：
 
-- 轨①：根 README Day 索引、`docs/ROADMAP.md`、day README、`notes/weekXX/`  
+- 轨①：根 README Day 索引、`docs/ROADMAP.md`、day README、`notes/agentguide/`  
 - 轨②：`tracks/harness/` 索引与章 README、`notes/learn-workbuddy/`、根 README 双轨表  
 
 流程见本地 `docs/PUBLIC_SYNC.md`（含 §Harness；不上传 GitHub）。全仓轨表：`docs/TRACKS.md`。

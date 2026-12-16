@@ -1,7 +1,7 @@
 # Week 2 / Day 10–11 — RAG 评估（RAGAs）
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 RAGAs 评估 RAG](../../../../notes/week02/day10-11-ragas-eval.md)
+> **长文教程**（可选）：[用 RAGAs 评估 RAG](../../../../notes/agentguide/week02/day10-11-ragas-eval.md)
 
 ## 今日目标
 

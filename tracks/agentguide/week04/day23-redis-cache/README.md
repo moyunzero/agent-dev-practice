@@ -1,7 +1,7 @@
 # Week 4 / Day 23 — Redis 缓存 LLM 响应
 
 > **状态**：`available`  
-> **长文教程**（可选）：[给 Agent 加 Redis 缓存](../../../../notes/week04/day23-redis-cache.md)
+> **长文教程**（可选）：[给 Agent 加 Redis 缓存](../../../../notes/agentguide/week04/day23-redis-cache.md)
 
 ## 今日目标
 

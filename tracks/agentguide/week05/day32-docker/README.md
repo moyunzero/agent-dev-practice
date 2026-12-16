@@ -1,7 +1,7 @@
 # Week 5 / Day 32 — FastAPI Dockerfile
 
 > **状态**：`available`  
-> **长文教程**（可选）：[为 FastAPI 编写 Dockerfile 并成功构建镜像](../../../../notes/week05/day32-docker.md)
+> **长文教程**（可选）：[为 FastAPI 编写 Dockerfile 并成功构建镜像](../../../../notes/agentguide/week05/day32-docker.md)
 
 ## 今日目标
 

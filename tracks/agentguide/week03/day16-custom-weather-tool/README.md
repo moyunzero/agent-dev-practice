@@ -1,7 +1,7 @@
 # Week 3 / Day 16 — 自定义天气工具
 
 > **状态**：`available`  
-> **长文教程**（可选）：[手写查天气自定义工具并挂进 LangChain Agent](../../../../notes/week03/day16-custom-weather-tool.md)
+> **长文教程**（可选）：[手写查天气自定义工具并挂进 LangChain Agent](../../../../notes/agentguide/week03/day16-custom-weather-tool.md)
 
 ## 今日目标
 

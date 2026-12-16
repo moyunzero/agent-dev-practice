@@ -1,7 +1,7 @@
 # Week 3 / Day 15 — Agent 核心概念（ReAct）
 
 > **状态**：`available`  
-> **长文教程**（可选）：[理解 ReAct：用 LangChain create_agent 跑通第一个带工具的 Agent](../../../../notes/week03/day15-react-agent.md)
+> **长文教程**（可选）：[理解 ReAct：用 LangChain create_agent 跑通第一个带工具的 Agent](../../../../notes/agentguide/week03/day15-react-agent.md)
 
 ## 今日目标
 

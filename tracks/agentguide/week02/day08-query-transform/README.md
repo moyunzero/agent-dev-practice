@@ -1,7 +1,7 @@
 # Week 2 / Day 8 — Query Transformation
 
 > **状态**：`available`  
-> **长文教程**（可选）：[检索前先改写问句：Multi-Query 与 HyDE](../../../../notes/week02/day08-query-transform.md)
+> **长文教程**（可选）：[检索前先改写问句：Multi-Query 与 HyDE](../../../../notes/agentguide/week02/day08-query-transform.md)
 
 ## 今日目标
 

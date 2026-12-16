@@ -1,7 +1,7 @@
 # Week 4 / Day 22 — 性能瓶颈分析
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 cProfile 和 py-spy 分析现有 Agent 的性能瓶颈](../../../../notes/week04/day22-perf-profile.md)
+> **长文教程**（可选）：[用 cProfile 和 py-spy 分析现有 Agent 的性能瓶颈](../../../../notes/agentguide/week04/day22-perf-profile.md)
 
 ## 今日目标
 

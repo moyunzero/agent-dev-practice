@@ -1,7 +1,7 @@
 # Week 4 / Day 26 — Embedding 与 Rerank 批处理
 
 > **状态**：`available`  
-> **长文教程**（可选）：[给 Embedding 和 Rerank 做批处理](../../../../notes/week04/day26-batching.md)
+> **长文教程**（可选）：[给 Embedding 和 Rerank 做批处理](../../../../notes/agentguide/week04/day26-batching.md)
 
 ## 今日目标
 

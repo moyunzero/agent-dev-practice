@@ -1,7 +1,7 @@
 # Week 3 / Day 21 — 研究助手（RAG + Web）
 
 > **状态**：`available`  
-> **长文教程**（可选）：[做一周收官的研究助手：RAG + Web 搜索](../../../../notes/week03/day21-research-assistant.md)
+> **长文教程**（可选）：[做一周收官的研究助手：RAG + Web 搜索](../../../../notes/agentguide/week03/day21-research-assistant.md)
 
 ## 今日目标
 

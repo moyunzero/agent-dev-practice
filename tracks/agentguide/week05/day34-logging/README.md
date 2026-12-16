@@ -1,7 +1,7 @@
 # Week 5 / Day 34 — JSON 结构化日志
 
 > **状态**：`available`  
-> **长文教程**（可选）：[把 FastAPI 日志打成 JSON](../../../../notes/week05/day34-logging.md)
+> **长文教程**（可选）：[把 FastAPI 日志打成 JSON](../../../../notes/agentguide/week05/day34-logging.md)
 
 ## 今日目标
 

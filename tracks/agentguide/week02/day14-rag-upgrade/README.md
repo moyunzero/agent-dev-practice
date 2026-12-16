@@ -1,7 +1,7 @@
 # Week 2 / Day 14 — RAG 系统升级
 
 > **状态**：`available`  
-> **长文教程**（可选）：[把 Week1 Naive RAG 升级成 Hybrid + Rerank + Milvus](../../../../notes/week02/day14-rag-upgrade.md)
+> **长文教程**（可选）：[把 Week1 Naive RAG 升级成 Hybrid + Rerank + Milvus](../../../../notes/agentguide/week02/day14-rag-upgrade.md)
 
 ## 今日目标
 

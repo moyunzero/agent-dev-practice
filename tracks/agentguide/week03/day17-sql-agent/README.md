@@ -1,7 +1,7 @@
 # Week 3 / Day 17 — SQL Agent
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用自然语言查 SQLite](../../../../notes/week03/day17-sql-agent.md)
+> **长文教程**（可选）：[用自然语言查 SQLite](../../../../notes/agentguide/week03/day17-sql-agent.md)
 
 ## 今日目标
 

@@ -1,7 +1,7 @@
 # Week 2 / Day 12 — Milvus 向量库
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 Docker 部署 Milvus 并跑通 Python SDK](../../../../notes/week02/day12-milvus.md)
+> **长文教程**（可选）：[用 Docker 部署 Milvus 并跑通 Python SDK](../../../../notes/agentguide/week02/day12-milvus.md)
 
 ## 今日目标
 

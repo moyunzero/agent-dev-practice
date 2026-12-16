@@ -2,7 +2,7 @@
 
 > **状态**：`available`  
 > **前置**：Day 36–38（Multi-Agent 直觉；本课换框架）  
-> **长文教程**（可选）：[用 CrewAI 跑通 Agent / Task / Crew / Process 最小示例](../../../../notes/week06/day39-40-crewai-core.md)
+> **长文教程**（可选）：[用 CrewAI 跑通 Agent / Task / Crew / Process 最小示例](../../../../notes/agentguide/week06/day39-40-crewai-core.md)
 
 ## 今日目标
 

@@ -1,7 +1,7 @@
 # Week 7–8 / Day 59–60 — 系统设计与面试 Mock
 
 > **状态**：`available`  
-> **长文教程**：[Agent 岗系统设计面试：四步骨架、两套案例与追问怎么答](../../../../notes/week07/day59-60-interview-mock.md)
+> **长文教程**：[Agent 岗系统设计面试：四步骨架、两套案例与追问怎么答](../../../../notes/agentguide/week07/day59-60-interview-mock.md)
 
 ## 今日目标
 

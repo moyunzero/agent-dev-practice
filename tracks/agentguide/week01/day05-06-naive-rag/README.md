@@ -1,7 +1,7 @@
 # Week 1 / Day 5–6 — 手撕 Naive RAG
 
 > **状态**：`available`  
-> **长文教程**（可选）：[手撕 Naive RAG 端到端文档问答 API](../../../../notes/week01/day05-06-naive-rag.md)
+> **长文教程**（可选）：[手撕 Naive RAG 端到端文档问答 API](../../../../notes/agentguide/week01/day05-06-naive-rag.md)
 
 ## 今日目标
 

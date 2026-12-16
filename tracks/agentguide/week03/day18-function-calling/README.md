@@ -1,7 +1,7 @@
 # Week 3 / Day 18 — Function Calling
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 OpenAI API 做 Function Calling](../../../../notes/week03/day18-function-calling.md)
+> **长文教程**（可选）：[用 OpenAI API 做 Function Calling](../../../../notes/agentguide/week03/day18-function-calling.md)
 
 ## 今日目标
 

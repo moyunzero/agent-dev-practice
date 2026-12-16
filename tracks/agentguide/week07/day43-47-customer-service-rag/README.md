@@ -2,7 +2,7 @@
 
 > **状态**：`available`  
 > **前置**：Week1–6 基础（FastAPI / RAG 概念）  
-> **长文教程**（可选）：[电商智能客服：先查 PostgreSQL，再 FAQ 回退](../../../../notes/week07/day43-47-customer-service-rag.md)
+> **长文教程**（可选）：[电商智能客服：先查 PostgreSQL，再 FAQ 回退](../../../../notes/agentguide/week07/day43-47-customer-service-rag.md)
 
 ## 今日目标
 

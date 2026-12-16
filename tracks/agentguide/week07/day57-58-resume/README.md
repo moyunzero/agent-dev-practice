@@ -1,7 +1,7 @@
 # Week 7–8 / Day 57–58 — 简历撰写与项目总结
 
 > **状态**：`available`  
-> **长文教程**：[把两个 Agent 项目写进开发岗简历：结构、量化与数字纪律](../../../../notes/week07/day57-58-resume.md)
+> **长文教程**：[把两个 Agent 项目写进开发岗简历：结构、量化与数字纪律](../../../../notes/agentguide/week07/day57-58-resume.md)
 
 ## 今日目标
 

@@ -1,10 +1,12 @@
 # AgentGuide 轨（阶段①）— 开发岗 Day 1–60
 
+[中文](./README.md) · [English](./README.en.md)
+
 > **状态**：`available`  
 > **轨登记**：[docs/TRACKS.md](../../docs/TRACKS.md) · **落地路线**：[docs/ROADMAP.md](../../docs/ROADMAP.md)  
-> **上游**：[AgentGuide 开发岗路线](https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md)
+> **路线**：[AgentGuide 开发岗路线](https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md)
 
-本目录是本仓阶段①的**全部可跑代码**（原仓库根下的 `week01/`…`week07/` 已迁入此处）。长文在 [`notes/weekXX/`](../../notes/)。
+本目录是本仓阶段①的**全部可跑代码**（原仓库根下的 `week01/`…`week07/` 已迁入此处）。长文在 [`notes/agentguide/`](../../notes/agentguide/)。
 
 ## 60 秒跑通
 

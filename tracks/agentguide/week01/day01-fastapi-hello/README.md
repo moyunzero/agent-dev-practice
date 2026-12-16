@@ -1,7 +1,7 @@
 # Week 1 / Day 1 — FastAPI Hello
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 FastAPI 搭双后端最小 API](../../../../notes/week01/day01-fastapi.md) — 想深入原理再看；**本 README 可独立跟练**
+> **长文教程**（可选）：[用 FastAPI 搭双后端最小 API](../../../../notes/agentguide/week01/day01-fastapi.md) — 想深入原理再看；**本 README 可独立跟练**
 
 ## 今日目标
 

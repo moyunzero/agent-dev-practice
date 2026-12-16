@@ -1,7 +1,7 @@
 # Week 5 / Day 30 — Prometheus 指标监控
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 Prometheus 暴露 FastAPI 的 QPS、延迟与错误率](../../../../notes/week05/day30-prometheus.md)
+> **长文教程**（可选）：[用 Prometheus 暴露 FastAPI 的 QPS、延迟与错误率](../../../../notes/agentguide/week05/day30-prometheus.md)
 
 ## 今日目标
 

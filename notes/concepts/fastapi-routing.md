@@ -2,7 +2,7 @@
 
 - ID：`concept-fastapi-routing`
 - 首次出现：Week 01 Day 01
-- 相关日记：`notes/week01/day01-fastapi.md`
+- 相关日记：`notes/agentguide/week01/day01-fastapi.md`
 
 ## 一句话
 

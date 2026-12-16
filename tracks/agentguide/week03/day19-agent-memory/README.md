@@ -1,7 +1,7 @@
 # Week 3 / Day 19 — Agent Memory
 
 > **状态**：`available`  
-> **长文教程**（可选）：[给 Agent 加对话记忆](../../../../notes/week03/day19-agent-memory.md)
+> **长文教程**（可选）：[给 Agent 加对话记忆](../../../../notes/agentguide/week03/day19-agent-memory.md)
 
 ## 今日目标
 

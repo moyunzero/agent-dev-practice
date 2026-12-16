@@ -1,7 +1,7 @@
 # Week 5 / Day 29 — LangSmith 链路追踪
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 LangSmith 追踪 Agent 调用链](../../../../notes/week05/day29-tracing.md)
+> **长文教程**（可选）：[用 LangSmith 追踪 Agent 调用链](../../../../notes/agentguide/week05/day29-tracing.md)
 
 ## 今日目标
 

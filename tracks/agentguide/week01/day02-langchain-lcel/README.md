@@ -1,7 +1,7 @@
 # Week 1 / Day 2 — LangChain 六大模块 + LCEL
 
 > **状态**：`available`  
-> **长文教程**（可选）：[理解六大模块并熟练 LCEL](../../../../notes/week01/day02-langchain-lcel.md)
+> **长文教程**（可选）：[理解六大模块并熟练 LCEL](../../../../notes/agentguide/week01/day02-langchain-lcel.md)
 
 ## 今日目标
 

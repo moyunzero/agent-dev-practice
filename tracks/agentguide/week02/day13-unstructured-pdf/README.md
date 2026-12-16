@@ -1,7 +1,7 @@
 # Week 2 / Day 13 — 复杂 PDF / Unstructured
 
 > **状态**：`available`  
-> **长文教程**（可选）：[用 Unstructured 解析含表格的复杂 PDF](../../../../notes/week02/day13-unstructured-pdf.md)
+> **长文教程**（可选）：[用 Unstructured 解析含表格的复杂 PDF](../../../../notes/agentguide/week02/day13-unstructured-pdf.md)
 
 ## 今日目标
 

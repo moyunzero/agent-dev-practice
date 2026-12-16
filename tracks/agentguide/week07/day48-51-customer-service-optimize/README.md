@@ -1,7 +1,7 @@
 # Week 7 / Day 48–51 — 项目一：优化与部署
 
 > **状态**：`available`  
-> **长文教程**：[智能客服优化与部署：Compose 整栈、监控大盘与压测达标](../../../../notes/week07/day48-51-customer-service-optimize.md)
+> **长文教程**：[智能客服优化与部署：Compose 整栈、监控大盘与压测达标](../../../../notes/agentguide/week07/day48-51-customer-service-optimize.md)
 
 ## 今日目标
 
