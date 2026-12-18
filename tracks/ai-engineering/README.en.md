@@ -13,7 +13,7 @@ Long-form notes (Chinese): [`notes/ai-engineering/`](../../notes/ai-engineering/
 
 | Phase | Topic | Status | Slice root |
 |------:|-------|:------:|------------|
-| 0 | Setup & Tooling | `in_progress` | [p00-setup-and-tooling](./p00-setup-and-tooling/) ([01 Dev Environment](./p00-setup-and-tooling/01-dev-environment/) `available`) |
+| 0 | Setup & Tooling | `in_progress` | [p00-setup-and-tooling](./p00-setup-and-tooling/) ([01](./p00-setup-and-tooling/01-dev-environment/) · [02](./p00-setup-and-tooling/02-git-and-collaboration/) `available`) |
 | 1 | Math Foundations | `planned` | — |
 | 2 | ML Fundamentals | `planned` | — |
 | 3 | Deep Learning Core | `planned` | — |

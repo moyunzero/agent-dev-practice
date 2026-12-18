@@ -12,5 +12,6 @@
 | 课 | 标题 | 状态 | 长文 | 代码 |
 |----|------|:----:|------|------|
 | 01 | Dev Environment | `available` | [01-dev-environment.md](./p00/01-dev-environment.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) |
+| 02 | Git & Collaboration | `available` | [02-git-and-collaboration.md](./p00/02-git-and-collaboration.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/) |
 
 完整课程与测验以上游为准。

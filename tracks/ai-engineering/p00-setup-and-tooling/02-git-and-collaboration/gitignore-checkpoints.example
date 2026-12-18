@@ -1,0 +1,4 @@
+# AI Engineering from Scratch · Lesson 02 — model checkpoints (do not commit)
+*.pt
+*.pth
+*.safetensors

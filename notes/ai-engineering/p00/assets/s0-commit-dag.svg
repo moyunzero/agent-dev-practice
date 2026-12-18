@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" role="img" aria-labelledby="title desc">
+  <!-- Static export inspired by upstream figure s0-commit-dag (site/figures-setup.js · MIT) -->
+  <title id="title">COMMIT DAG</title>
+  <desc id="desc">main advances while a branch diverges, then merges back. Experiment on a branch, merge when it works.</desc>
+  <style>
+    .bg{fill:#fafaf5}.ink{fill:#1a1a1a;stroke:#1a1a1a}.mute{fill:#777}.bp{fill:#3553ff;stroke:#3553ff}
+    .line{fill:none;stroke:#555;stroke-width:1.5}.line-bp{fill:none;stroke:#3553ff;stroke-width:1.5}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#080b18}.ink{fill:#f4f1e8;stroke:#d9dded}.mute{fill:#aab2cf}.bp{fill:#7892ff;stroke:#7892ff}
+      .line{stroke:#d9dded}.line-bp{stroke:#7892ff}
+    }
+  </style>
+  <rect class="bg" width="520" height="210"/>
+  <text class="mono mute" x="46" y="149" font-size="9" text-anchor="end">main</text>
+  <text class="mono mute" x="285" y="58" font-size="9">feature/lr-sweep</text>
+  <path class="line" d="M99 145 H161"/>
+  <path class="line" d="M179 145 H251"/>
+  <path class="line-bp" d="M177 138 L243 87"/>
+  <path class="line-bp" d="M259 80 H311"/>
+  <path class="line" d="M269 145 H391"/>
+  <path class="line-bp" d="M327 87 L393 138"/>
+  <circle class="ink" cx="90" cy="145" r="9" fill="#fafaf5" stroke-width="1.6"/>
+  <circle class="ink" cx="170" cy="145" r="9" fill="#fafaf5" stroke-width="1.6"/>
+  <circle class="ink" cx="260" cy="145" r="9" fill="#fafaf5" stroke-width="1.6"/>
+  <circle class="bp" cx="250" cy="80" r="9" fill="#eee" stroke-width="1.6"/>
+  <circle class="bp" cx="320" cy="80" r="9" fill="#eee" stroke-width="1.6"/>
+  <circle class="bp" cx="400" cy="145" r="9" fill="#eee" stroke-width="1.6"/>
+  <text class="mono bp" x="400" y="175" font-size="9" text-anchor="middle" fill="#3553ff" stroke="none">merge commit</text>
+  <text class="mono mute" x="260" y="200" font-size="9" text-anchor="middle">experiment on a branch, merge when it works</text>
+</svg>

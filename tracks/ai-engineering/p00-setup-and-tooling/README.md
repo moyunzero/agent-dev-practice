@@ -8,3 +8,4 @@
 | # | Lesson | 状态 | 切片 | 长文 |
 |---|--------|:----:|------|------|
 | 01 | Dev Environment | `available` | [01-dev-environment](./01-dev-environment/) | [notes](../../../notes/ai-engineering/p00/01-dev-environment.md) |
+| 02 | Git & Collaboration | `available` | [02-git-and-collaboration](./02-git-and-collaboration/) | [notes](../../../notes/ai-engineering/p00/02-git-and-collaboration.md) |

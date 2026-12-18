@@ -46,3 +46,8 @@ ai-engineering-from-scratch-main/
 
 # 个人博客成稿（对外发布用，不进本仓 Git）
 notes/ai-engineering/blog/
+
+# Model checkpoints (AI Engineering L02)
+*.pt
+*.pth
+*.safetensors

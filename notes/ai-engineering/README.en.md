@@ -12,5 +12,6 @@ Published per mastered lesson. Rows move to `available` after mastery + article 
 | # | Title | Status | Write-up | Code |
 |---|-------|:------:|----------|------|
 | 01 | Dev Environment | `available` | [01-dev-environment.md](./p00/01-dev-environment.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) |
+| 02 | Git & Collaboration | `available` | [02-git-and-collaboration.md](./p00/02-git-and-collaboration.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/) |
 
 Full curriculum and quizzes remain upstream.
