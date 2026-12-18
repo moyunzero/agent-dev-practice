@@ -9,3 +9,4 @@ Files in this directory are derived from [AI Engineering from Scratch](https://g
 | `006-ai-engineering-learning-paths-mobile.svg` | `site/assets/figures/006-ai-engineering-learning-paths-mobile.svg` |
 | `s0-commit-dag.svg` | Lesson figure id `s0-commit-dag` in `site/figures-setup.js` (static export for Markdown) |
 | `s0-gpu-dispatch.svg` | Lesson figure id `s0-gpu-dispatch` in `site/figures-setup.js` (static export for Markdown) |
+| `s0-secret-inject.svg` | Lesson figure id `s0-secret-inject` in `site/figures-setup.js` (static export for Markdown) |

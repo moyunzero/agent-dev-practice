@@ -14,5 +14,6 @@
 | 01 | Dev Environment | `available` | [01-dev-environment.md](./p00/01-dev-environment.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) |
 | 02 | Git & Collaboration | `available` | [02-git-and-collaboration.md](./p00/02-git-and-collaboration.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/) |
 | 03 | GPU Setup & Cloud | `available` | [03-gpu-setup-and-cloud.md](./p00/03-gpu-setup-and-cloud.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/03-gpu-setup-and-cloud/) |
+| 04 | APIs & Keys | `available` | [04-apis-and-keys.md](./p00/04-apis-and-keys.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/04-apis-and-keys/) |
 
 完整课程与测验以上游为准。
