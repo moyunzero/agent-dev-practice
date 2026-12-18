@@ -15,5 +15,6 @@ Published per mastered lesson. Rows move to `available` after mastery + article 
 | 02 | Git & Collaboration | `available` | [02-git-and-collaboration.md](./p00/02-git-and-collaboration.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/) |
 | 03 | GPU Setup & Cloud | `available` | [03-gpu-setup-and-cloud.md](./p00/03-gpu-setup-and-cloud.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/03-gpu-setup-and-cloud/) |
 | 04 | APIs & Keys | `available` | [04-apis-and-keys.md](./p00/04-apis-and-keys.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/04-apis-and-keys/) |
+| 05 | Jupyter Notebooks | `available` | [05-jupyter-notebooks.md](./p00/05-jupyter-notebooks.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/05-jupyter-notebooks/) |
 
 Full curriculum and quizzes remain upstream.
