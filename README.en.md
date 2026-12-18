@@ -334,7 +334,7 @@ Details: [tracks/harness/README.md](tracks/harness/README.md)
 
 Upstream: [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · slices: [tracks/ai-engineering/](tracks/ai-engineering/) · write-ups: [notes/ai-engineering/](notes/ai-engineering/)
 
-Runnable lesson slices publish as lessons are mastered. Phase index: track README. Published: Phase 0 · [01 Dev Environment](tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) · [02 Git & Collaboration](tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/).
+Runnable lesson slices publish as lessons are mastered. Phase index: track README. Published: Phase 0 · [01](tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) · [02](tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/) · [03 GPU Setup & Cloud](tracks/ai-engineering/p00-setup-and-tooling/03-gpu-setup-and-cloud/).
 
 ---
 

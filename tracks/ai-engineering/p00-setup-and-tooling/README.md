@@ -9,3 +9,4 @@
 |---|--------|:----:|------|------|
 | 01 | Dev Environment | `available` | [01-dev-environment](./01-dev-environment/) | [notes](../../../notes/ai-engineering/p00/01-dev-environment.md) |
 | 02 | Git & Collaboration | `available` | [02-git-and-collaboration](./02-git-and-collaboration/) | [notes](../../../notes/ai-engineering/p00/02-git-and-collaboration.md) |
+| 03 | GPU Setup & Cloud | `available` | [03-gpu-setup-and-cloud](./03-gpu-setup-and-cloud/) | [notes](../../../notes/ai-engineering/p00/03-gpu-setup-and-cloud.md) |

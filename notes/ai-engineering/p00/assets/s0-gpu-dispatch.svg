@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" role="img" aria-labelledby="title desc">
+  <!-- Static export inspired by upstream figure s0-gpu-dispatch (site/figures-setup.js · MIT) -->
+  <title id="title">DISPATCH TO THE ACCELERATOR</title>
+  <desc id="desc">Same matmul batch: one lane crawls on CPU, the other streams through the GPU.</desc>
+  <style>
+    .bg{fill:#fafaf5}.ink{fill:#1a1a1a;stroke:#1a1a1a}.mute{fill:#777;stroke:#777}.bp{fill:#3553ff;stroke:#3553ff}
+    .surf{fill:#eee}.soft{stroke:#bbb;fill:none;stroke-dasharray:3 4}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#080b18}.ink{fill:#f4f1e8;stroke:#d9dded}.mute{fill:#aab2cf;stroke:#aab2cf}.bp{fill:#7892ff;stroke:#7892ff}
+      .surf{fill:#1a2035}.soft{stroke:#4a5568}
+    }
+  </style>
+  <rect class="bg" width="520" height="230"/>
+  <text class="mono mute" x="255" y="28" font-size="9" text-anchor="middle" stroke="none">same jobs, two backends</text>
+  <rect class="ink" x="27" y="91" width="96" height="48" fill="#fafaf5" stroke-width="1.4"/>
+  <text class="mono ink" x="75" y="112" font-size="10" text-anchor="middle" stroke="none">matmul</text>
+  <text class="mono mute" x="75" y="127" font-size="9" text-anchor="middle" stroke="none">batch</text>
+  <path class="soft" d="M127 105 L366 70" stroke-width="1"/>
+  <path class="soft" d="M127 125 L366 165" stroke-width="1"/>
+  <rect class="mute" x="370" y="44" width="120" height="52" fill="#fafaf5" stroke-width="1.4"/>
+  <text class="mono ink" x="430" y="62" font-size="10" text-anchor="middle" stroke="none">CPU</text>
+  <rect class="surf" x="382" y="76" width="96" height="8"/>
+  <rect class="mute" x="382" y="76" width="48" height="8" stroke="none"/>
+  <rect class="bp" x="370" y="139" width="120" height="52" fill="#fafaf5" stroke-width="1.4"/>
+  <text class="mono bp" x="430" y="157" font-size="10" text-anchor="middle" stroke="none" fill="#3553ff">GPU</text>
+  <rect class="surf" x="382" y="171" width="96" height="8"/>
+  <rect class="bp" x="382" y="171" width="96" height="8" stroke="none"/>
+  <circle class="mute" cx="200" cy="95" r="5" stroke="none"/>
+  <circle class="bp" cx="180" cy="140" r="5" stroke="none"/>
+  <circle class="bp" cx="220" cy="148" r="5" stroke="none"/>
+  <circle class="bp" cx="260" cy="155" r="5" stroke="none"/>
+  <circle class="bp" cx="300" cy="160" r="5" stroke="none"/>
+  <text class="mono mute" x="430" y="112" font-size="9" text-anchor="middle" stroke="none">one epoch: ~8 hours</text>
+  <text class="mono bp" x="430" y="207" font-size="9" text-anchor="middle" stroke="none" fill="#3553ff">~10 minutes · 48x</text>
+</svg>

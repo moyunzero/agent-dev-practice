@@ -332,7 +332,7 @@ agent-dev-practice/
 
 上游：[AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 本仓切片：[tracks/ai-engineering/](tracks/ai-engineering/) · 长文：[notes/ai-engineering/](notes/ai-engineering/)
 
-课级可跑切片随学会进度增量发布；Phase 索引见轨 README。已发布：Phase 0 · [01 Dev Environment](tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) · [02 Git & Collaboration](tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/)。
+课级可跑切片随学会进度增量发布；Phase 索引见轨 README。已发布：Phase 0 · [01](tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) · [02](tracks/ai-engineering/p00-setup-and-tooling/02-git-and-collaboration/) · [03 GPU Setup & Cloud](tracks/ai-engineering/p00-setup-and-tooling/03-gpu-setup-and-cloud/)。
 
 ---
 
