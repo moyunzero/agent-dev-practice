@@ -12,3 +12,4 @@
 | 03 | GPU Setup & Cloud | `available` | [03-gpu-setup-and-cloud](./03-gpu-setup-and-cloud/) | [notes](../../../notes/ai-engineering/p00/03-gpu-setup-and-cloud.md) |
 | 04 | APIs & Keys | `available` | [04-apis-and-keys](./04-apis-and-keys/) | [notes](../../../notes/ai-engineering/p00/04-apis-and-keys.md) |
 | 05 | Jupyter Notebooks | `available` | [05-jupyter-notebooks](./05-jupyter-notebooks/) | [notes](../../../notes/ai-engineering/p00/05-jupyter-notebooks.md) |
+| 06 | Python Environments | `available` | [06-python-environments](./06-python-environments/) | [notes](../../../notes/ai-engineering/p00/06-python-environments.md) |

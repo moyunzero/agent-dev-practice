@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" role="img" aria-labelledby="title desc">
+  <!-- Static export inspired by upstream figure s0-env-isolation (site/figures-setup.js · MIT) -->
+  <title id="title">DEPENDENCY ISOLATION</title>
+  <desc id="desc">Each project keeps its own torch; the global install collides.</desc>
+  <style>
+    .bg{fill:#fafaf5}.ink{fill:#1a1a1a;stroke:#1a1a1a}.mute{fill:#777;stroke:#777}.bp{fill:#3553ff;stroke:#3553ff}
+    .warn{fill:#c45c26;stroke:#c45c26}.surf{fill:#f0eee6;stroke:#bbb}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#080b18}.ink{fill:#f4f1e8;stroke:#d9dded}.mute{fill:#aab2cf;stroke:#aab2cf}.bp{fill:#7892ff;stroke:#7892ff}
+      .warn{fill:#e8a06a;stroke:#e8a06a}.surf{fill:#12162a;stroke:#4a5568}
+    }
+  </style>
+  <rect class="bg" width="520" height="240"/>
+  <text class="mono mute" x="260" y="28" font-size="9" text-anchor="middle" stroke="none">one interpreter per project, packages resolved inside it</text>
+
+  <rect class="ink" x="30" y="40" width="210" height="90" fill="#fafaf5" stroke-width="1.4"/>
+  <text class="mono ink" x="42" y="58" font-size="10" stroke="none">project-a</text>
+  <text class="mono bp" x="228" y="58" font-size="9" text-anchor="end" stroke="none" fill="#3553ff">.venv</text>
+  <rect class="surf" x="45" y="72" width="180" height="40" stroke-width="1"/>
+  <rect class="bp" x="55" y="80" width="160" height="26" fill="#fafaf5" stroke-width="1.2"/>
+  <text class="mono bp" x="135" y="97" font-size="9" text-anchor="middle" stroke="none" fill="#3553ff">torch 2.4 · cu124</text>
+
+  <rect class="ink" x="280" y="40" width="210" height="90" fill="#fafaf5" stroke-width="1.4"/>
+  <text class="mono ink" x="292" y="58" font-size="10" stroke="none">project-b</text>
+  <text class="mono bp" x="478" y="58" font-size="9" text-anchor="end" stroke="none" fill="#3553ff">.venv</text>
+  <rect class="surf" x="295" y="72" width="180" height="40" stroke-width="1"/>
+  <rect class="bp" x="305" y="80" width="160" height="26" fill="#fafaf5" stroke-width="1.2"/>
+  <text class="mono bp" x="385" y="97" font-size="9" text-anchor="middle" stroke="none" fill="#3553ff">torch 2.1 · cu118</text>
+
+  <rect class="ink" x="110" y="166" width="300" height="52" fill="#fafaf5" stroke-width="1.2"/>
+  <text class="mono ink" x="260" y="186" font-size="9" text-anchor="middle" stroke="none">global site-packages</text>
+  <rect class="warn" x="194" y="192" width="132" height="20" fill="#fafaf5" stroke-width="1.2"/>
+  <text class="mono warn" x="260" y="206" font-size="9" text-anchor="middle" stroke="none" fill="#c45c26">torch 2.? · both broken</text>
+</svg>
