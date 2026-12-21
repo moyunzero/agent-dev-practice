@@ -17,5 +17,6 @@
 | 04 | APIs & Keys | `available` | [04-apis-and-keys.md](./p00/04-apis-and-keys.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/04-apis-and-keys/) |
 | 05 | Jupyter Notebooks | `available` | [05-jupyter-notebooks.md](./p00/05-jupyter-notebooks.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/05-jupyter-notebooks/) |
 | 06 | Python Environments | `available` | [06-python-environments.md](./p00/06-python-environments.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/06-python-environments/) |
+| 07 | Docker for AI | `available` | [07-docker-for-ai.md](./p00/07-docker-for-ai.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/07-docker-for-ai/) |
 
 完整课程与测验以上游为准。
