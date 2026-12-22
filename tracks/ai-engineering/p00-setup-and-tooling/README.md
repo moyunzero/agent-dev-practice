@@ -14,3 +14,4 @@
 | 05 | Jupyter Notebooks | `available` | [05-jupyter-notebooks](./05-jupyter-notebooks/) | [notes](../../../notes/ai-engineering/p00/05-jupyter-notebooks.md) |
 | 06 | Python Environments | `available` | [06-python-environments](./06-python-environments/) | [notes](../../../notes/ai-engineering/p00/06-python-environments.md) |
 | 07 | Docker for AI | `available` | [07-docker-for-ai](./07-docker-for-ai/) | [notes](../../../notes/ai-engineering/p00/07-docker-for-ai.md) |
+| 08 | Editor Setup | `available` | [08-editor-setup](./08-editor-setup/) | [notes](../../../notes/ai-engineering/p00/08-editor-setup.md) |
