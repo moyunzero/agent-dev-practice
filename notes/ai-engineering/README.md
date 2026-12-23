@@ -5,7 +5,7 @@
 > 阶段③笔记。可跑代码见 [`tracks/ai-engineering/`](../../tracks/ai-engineering/) · 轨登记 [`docs/TRACKS.md`](../../docs/TRACKS.md)  
 > 上游：[AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-按 **Phase / 课** 增量发布。学会一课、掌握检查通过并确认文章后，本表补一行 `available`。
+按 **Phase / 课** 增量发布。一课的可跑切片、验收命令和长文齐了，本表补一行 `available`。
 
 ## Phase 0 — Setup & Tooling
 

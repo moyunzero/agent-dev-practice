@@ -1,5 +1,14 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Discussions · 组队学习
+    url: https://github.com/moyunzero/agent-dev-practice/discussions
+    about: 约同一 Day / 章一起跑、贴验收输出、问下一步怎么学
+  - name: 学习指南 / Study guide
+    url: https://github.com/moyunzero/agent-dev-practice/blob/main/docs/STUDY.md
+    about: 先看怎么学、按目标选入口，再开 Issue
+  - name: 贡献指南 / Contributing
+    url: https://github.com/moyunzero/agent-dev-practice/blob/main/CONTRIBUTING.md
+    about: 好上手的贡献、PR 范围与自检清单
   - name: AgentGuide 上游路线
     url: https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md
-    about: 本仓库对齐的开发岗 8 周学习计划
+    about: 本仓库轨①对齐的开发岗 8 周学习计划

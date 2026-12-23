@@ -5,7 +5,7 @@
 > Track ③ notes (Chinese bodies). Runnable slices: [`tracks/ai-engineering/`](../../tracks/ai-engineering/) · Registry: [`docs/TRACKS.md`](../../docs/TRACKS.md)  
 > Upstream: [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-Published per mastered lesson. Rows move to `available` after mastery + article confirmation.
+Published per lesson. A row becomes `available` when the runnable slice, acceptance commands, and write-up are all in place.
 
 ## Phase 0 — Setup & Tooling
 

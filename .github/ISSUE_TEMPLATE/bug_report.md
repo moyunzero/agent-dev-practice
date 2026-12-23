@@ -1,23 +1,24 @@
 ---
-name: Day 跑不通 / 文档问题
-about: 报告某个 Day 的代码、验收命令或教程问题
-title: "[Day XX] "
+name: 跑不通 / Broken run
+about: 某个 Day / 章 / 课的代码、验收命令或教程对不上
+title: "[轨X · 编号] "
 labels: bug
 assignees: ''
 ---
 
-## Day 信息
+## 位置
 
-- **Week / Day**：（例如 Week 2 / Day 12）
+- **轨**：（① AgentGuide / ② Harness / ③ AI Engineering）
+- **编号**：（例如 Week 2 / Day 12，或 s04，或 Phase 0 / 04）
 - **目录路径**：（例如 `tracks/agentguide/week02/day12-milvus/`）
-- **教程链接**：（如有，例如 `notes/agentguide/week02/day12-milvus.md`）
+- **教程链接**：（如有）
 
 ## 环境
 
-- OS：（例如 macOS 15 / Ubuntu 22.04）
+- OS：（例如 macOS 15 / Ubuntu 22.04 / Windows 11）
 - Python 版本：
-- uv 版本：（`uv --version`）
-- Ollama 版本 / 模型：（`ollama list`）
+- 包管理：（`uv --version` 或 `pip --version`）
+- 模型 / 运行方式：（`ollama list`，或 `--demo`）
 - Docker：（是/否，版本）
 
 ## 复现步骤

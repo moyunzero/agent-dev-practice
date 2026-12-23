@@ -15,6 +15,10 @@ Three tracks: ① aligned with [AgentGuide](https://github.com/adongwanai/AgentG
 [![Harness s01–s24](https://img.shields.io/badge/Harness-s01--s24-available-brightgreen)](tracks/harness/)
 [![AIEFS 20 Phase](https://img.shields.io/badge/AIEFS-20_Phase-in_progress-yellow)](tracks/ai-engineering/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.en.md)
+[![GitHub stars](https://img.shields.io/github/stars/moyunzero/agent-dev-practice?style=social)](https://github.com/moyunzero/agent-dev-practice)
+
+**[Day 1 in 60 seconds](#quickstart)** · **[Choose a path](#choose-path)** · **[How to study](docs/STUDY.en.md)** · **[Learn together](#learn-together)** · **[Discussions](https://github.com/moyunzero/agent-dev-practice/discussions)** · **[Contributing](CONTRIBUTING.en.md)**
 
 ```mermaid
 flowchart TB
@@ -43,6 +47,35 @@ flowchart TB
 |---------------|------------------------|----------------|
 | [`tracks/agentguide/`](tracks/agentguide/README.en.md) · [`tracks/harness/`](tracks/harness/README.en.md) · [`tracks/ai-engineering/`](tracks/ai-engineering/README.en.md) | [`notes/agentguide/`](notes/agentguide/README.en.md) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/README.en.md) · [`notes/ai-engineering/`](notes/ai-engineering/README.en.md) | [`docs/TRACKS.md`](docs/TRACKS.md) |
 
+Roadmaps and full curricula stay with the upstream repos. This repo ships **runnable slices, acceptance commands, and beginner write-ups**. If you hit a gap while studying, a docs fix or a repro note is a real contribution.
+
+---
+
+## What you leave with
+
+| Track | What you can show |
+|-------|-------------------|
+| **① AgentGuide Day 1–60** | Doc QA API, research assistant, observable CS stack, research Multi-Agent; quantified resume bullets and system-design narration |
+| **② Harness s01–s24** | Teaching slices for desktop-agent loop, tool dispatch, permissions, sessions, memory, MCP, audit and sandbox |
+| **③ AI Engineering** | Lesson-by-lesson builds from setup and math; this repo publishes runnable slices as lessons land (Phase 0 now) |
+
+---
+
+<a id="choose-path"></a>
+
+## Choose a path
+
+| Your goal | Start here | Then |
+|-----------|------------|------|
+| Ship Agent / RAG engineering in 8 weeks | [Day 1 · FastAPI](tracks/agentguide/week01/day01-fastapi-hello/) | [Day index](#day-index) |
+| You can call APIs and want RAG | [Day 3 load/split](tracks/agentguide/week01/day03-rag-load-split/) → [Day 5–6 Naive RAG](tracks/agentguide/week01/day05-06-naive-rag/) | Week 2 hybrid retrieval |
+| Job hunt needs a demo project | [Day 43–47 CS RAG](tracks/agentguide/week07/day43-47-customer-service-rag/) | [Resume](notes/agentguide/week07/day57-58-resume.md) · [Mock](notes/agentguide/week07/day59-60-interview-mock.md) (Chinese) |
+| Understand desktop-agent loop / permissions | [s01 Agent Loop](tracks/harness/s01_agent_loop/) (`--demo` works offline) | [Harness index](#harness-index) |
+| Rebuild from environment and math | [Phase 0 · 01 Dev Environment](tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) | [Track ③ index](#aie-index) |
+| Confirm the machine can run this repo | Day 1 in 60 seconds below | Then pick a path above |
+
+On a first visit, do one thing: run Day 1 or s01 `--demo`, confirm the environment, then pick a track.
+
 ---
 
 ## Stuck on these?
@@ -64,6 +97,8 @@ This repo splits work by day / chapter. Every directory README lists **files →
 > Weeks 7–8 share [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md) (AgentGuide merges industry projects + interview prep). Not a missing week.
 
 ---
+
+<a id="quickstart"></a>
 
 ## Day 1 in 60 seconds
 
@@ -104,6 +139,19 @@ cd tracks/harness && pip install -r requirements.txt && python3 s01_agent_loop/c
 | **③ AI Engineering** | Build from math/tooling through LLM / agents / production; slices publish per lesson | [`tracks/ai-engineering/`](tracks/ai-engineering/) | [`notes/ai-engineering/`](notes/ai-engineering/) | `in_progress` |
 
 **Suggested path:** Track ① milestones #1–#3 → Week7–8 projects on your resume → Track ② s01 / s04 `--demo`. Track ③ can start at Phase 0 independently (parallel with ①/② is fine).
+
+---
+
+## How to study (one day / chapter / lesson)
+
+See the [study guide](docs/STUDY.en.md) for the full loop. The short version:
+
+1. Open that folder’s `README`: files, order, acceptance commands  
+2. Run the commands and match the output to the README  
+3. Change one parameter, prompt, or branch and run again  
+4. Explain in your own words: input, what happened, where to look on failure  
+
+Stuck on setup or a command? Paste **track + id + OS + full commands + error** in an [Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose). Running the same day together and posting acceptance output belongs in [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions).
 
 ---
 
@@ -193,6 +241,8 @@ All 24 chapters: [below](#harness-index) · [tracks/harness/README.md](tracks/ha
 - You’re following AgentGuide and need **matching code + tutorials**
 - Job hunting needs **quantified project evidence** and **system-design narration**
 - After track ① you want desktop-agent loop / tool governance / permissions (track ②)
+- You want to rebuild from environment, math, and small implementations (track ③)
+- You are willing to fix docs, add FAQs, or help others reproduce a run
 
 **Not a great fit if**
 
@@ -232,8 +282,10 @@ agent-dev-practice/
 │   └── ai-engineering/    # Track ③ write-ups (Chinese; publish per lesson)
 ├── docs/
 │   ├── TRACKS.md          # Track registry
-│   └── ROADMAP.md         # Track ① 8-week landing notes
+│   ├── ROADMAP.md         # Track ① 8-week landing notes
+│   └── STUDY.md           # Study loop and learning together
 ├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
 ├── README.md              # Chinese
 └── README.en.md           # English (this file)
 ```
@@ -376,14 +428,34 @@ Day4+ installs torch. Close other apps, or sync inside a single day folder. You 
 Track ①: **Day 1–60 all `available`.** Track ②: **s01–s24 all `available`.** Track ③: **`in_progress`** (slices from Phase 0; see [tracks/ai-engineering/](tracks/ai-engineering/)).
 </details>
 
+<details>
+<summary><strong>Can we study together or fix docs?</strong></summary>
+
+Yes. Agree on the same Day / chapter, run the acceptance commands, and paste output in [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions). Failed commands go to Issues. If a step is fuzzy, a command is stale, or another OS needs an extra note, send a small PR via [CONTRIBUTING.en.md](CONTRIBUTING.en.md). Cadence: [docs/STUDY.en.md](docs/STUDY.en.md).
+</details>
+
 ---
 
-## Contributing
+<a id="learn-together"></a>
 
-- Broken run → [open an Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose) (track + Day/chapter/lesson + environment)
+## Learn together
+
+This is a practice repo. Learners are welcome to fill gaps while they study:
+
+| Kind | What you can do |
+|------|-----------------|
+| Questions / study pairs | Use [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions) to run the same Day / chapter and paste acceptance output |
+| Docs | Typos, pitfalls you hit, steps that should be copy-pasteable |
+| Repro | After a Linux / Windows / other-model run, add environment notes |
+| Code | Fix acceptance commands or failure paths; keep the change to one day / chapter / lesson |
+| Translation | Translate `notes/` articles one at a time |
+
+- Study pairs and progress → [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions)
+- Broken run → [choose an Issue template](https://github.com/moyunzero/agent-dev-practice/issues/new/choose) (track + Day/chapter/lesson + environment)
 - Docs / code fixes → [CONTRIBUTING.en.md](CONTRIBUTING.en.md)
+- Study loop → [docs/STUDY.en.md](docs/STUDY.en.md)
 
-If this helps, star this repo plus [AgentGuide](https://github.com/adongwanai/AgentGuide), [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy), and [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
+If this helps, star this repo plus [AgentGuide](https://github.com/adongwanai/AgentGuide), [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy), and [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch). A star helps you find the repo later and helps other learners find the practice material.
 
 ---
 

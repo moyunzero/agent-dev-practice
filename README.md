@@ -13,6 +13,10 @@
 [![Harness s01–s24](https://img.shields.io/badge/Harness-s01--s24-available-brightgreen)](tracks/harness/)
 [![AIEFS 20 Phase](https://img.shields.io/badge/AIEFS-20_Phase-in_progress-yellow)](tracks/ai-engineering/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![GitHub stars](https://img.shields.io/github/stars/moyunzero/agent-dev-practice?style=social)](https://github.com/moyunzero/agent-dev-practice)
+
+**[60 秒跑通 Day 1](#quickstart)** · **[按目标选路径](#choose-path)** · **[怎么学](docs/STUDY.md)** · **[一起完善](#learn-together)** · **[Discussions](https://github.com/moyunzero/agent-dev-practice/discussions)** · **[贡献指南](CONTRIBUTING.md)**
 
 ```mermaid
 flowchart TB
@@ -41,6 +45,35 @@ flowchart TB
 |----------|----------|--------|
 | [`tracks/agentguide/`](tracks/agentguide/) · [`tracks/harness/`](tracks/harness/) · [`tracks/ai-engineering/`](tracks/ai-engineering/) | [`notes/agentguide/`](notes/agentguide/) · [`notes/learn-workbuddy/`](notes/learn-workbuddy/) · [`notes/ai-engineering/`](notes/ai-engineering/) | [`docs/TRACKS.md`](docs/TRACKS.md) |
 
+本仓和上游的分工：路线图、完整教案以各上游仓库为准；这里提供**可跑切片 + 验收命令 + 零基础长文**。欢迎边学边补文档、补边界、补你机器上的复现记录。
+
+---
+
+## 学完带走什么
+
+| 轨 | 结束时你能拿出手的东西 |
+|----|------------------------|
+| **① AgentGuide Day 1–60** | 文档问答 API、研究助手、可观测客服整栈、投研 Multi-Agent；简历能量化、系统设计能口述 |
+| **② Harness s01–s24** | 桌面 Agent 循环、工具分发、权限、会话、记忆、MCP、审计与沙盒的教学切片 |
+| **③ AI Engineering** | 从环境与数学起，按课手撕；本仓按学会进度发布可跑切片（当前 Phase 0） |
+
+---
+
+<a id="choose-path"></a>
+
+## 按你的目标选入口
+
+| 你现在想做的事 | 从这里开始 | 接着去 |
+|----------------|------------|--------|
+| 按 8 周把 Agent / RAG 工程跑通 | [Day 1 · FastAPI](tracks/agentguide/week01/day01-fastapi-hello/) | [Day 索引](#day-index) |
+| 已经会调 API，想补 RAG | [Day 3 加载分块](tracks/agentguide/week01/day03-rag-load-split/) → [Day 5–6 Naive RAG](tracks/agentguide/week01/day05-06-naive-rag/) | Week 2 混合检索 |
+| 求职，需要可演示项目 | [Day 43–47 客服 RAG](tracks/agentguide/week07/day43-47-customer-service-rag/) | [简历](notes/agentguide/week07/day57-58-resume.md) · [Mock](notes/agentguide/week07/day59-60-interview-mock.md) |
+| 想搞懂桌面 Agent 循环 / 权限 | [s01 Agent Loop](tracks/harness/s01_agent_loop/)（`--demo` 可离线） | [Harness 索引](#harness-index) |
+| 想从环境和数学重新打底 | [Phase 0 · 01 Dev Environment](tracks/ai-engineering/p00-setup-and-tooling/01-dev-environment/) | [轨③索引](#aie-index) |
+| 只想 60 秒确认本机能跑 | 下面「60 秒跑通 Day 1」 | 再走推荐体验 |
+
+第一次打开仓库，建议只做一件事：跑通 Day 1 或 s01 `--demo`，确认本机环境，再按上表选轨。
+
 ---
 
 ## 你是不是也被这些卡住了
@@ -62,6 +95,8 @@ flowchart TB
 > 第 7–8 周共用 [`tracks/agentguide/week07/`](tracks/agentguide/week07/README.md)（AgentGuide 把工业项目与面试合成一块），不是少做一周。
 
 ---
+
+<a id="quickstart"></a>
 
 ## 60 秒跑通 Day 1
 
@@ -102,6 +137,19 @@ cd tracks/harness && pip install -r requirements.txt && python3 s01_agent_loop/c
 | **③ AI Engineering** | 从环境与数学起手撕到 LLM / Agent / 生产；按课发布可跑切片 | [`tracks/ai-engineering/`](tracks/ai-engineering/) | [`notes/ai-engineering/`](notes/ai-engineering/) | `in_progress` |
 
 **建议路径：** 轨①体验下表 #1–#3 → Week7–8 工业项目写进简历 → 再跑轨② s01 / s04 `--demo`；轨③可自 Phase 0 起独立跟练（与①②可并行）。
+
+---
+
+## 怎么学（一天 / 一章 / 一课）
+
+更完整的节奏见 [学习指南](docs/STUDY.md)。最短闭环是：
+
+1. 打开该目录 `README`：看文件说明、推荐顺序、验收命令  
+2. 对照长文跑验收命令，确认终端输出和 README 一致  
+3. 改一处参数、提示词或分支，再跑一遍，确认输出按预期变化  
+4. 能用自己的话讲清：输入是什么、中间发生了什么、失败时先看哪  
+
+卡在环境或命令上，把**轨 + 编号 + 系统 + 完整命令 + 报错**贴到 [Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose)。同一天一起跑、互相贴验收输出，到 [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions)。
 
 ---
 
@@ -191,6 +239,8 @@ python3 s04_permission_hooks/code.py --demo
 - 在跟 AgentGuide，缺「配套代码 + 教程」
 - 求职需要**可量化项目经历**和**系统设计口述**
 - 通关后想搞懂桌面 Agent 的 loop / 工具治理 / 权限（轨②）
+- 想从环境、数学、手撕小实现重新打底（轨③）
+- 愿意边学边改文档、补 FAQ、帮别人复现
 
 **不太适合**
 
@@ -230,8 +280,10 @@ agent-dev-practice/
 │   └── ai-engineering/    # 轨③ 长文：按课发布
 ├── docs/
 │   ├── TRACKS.md          # 全仓学习轨登记
-│   └── ROADMAP.md         # 轨① 8 周落地
+│   ├── ROADMAP.md         # 轨① 8 周落地
+│   └── STUDY.md           # 学习节奏与一起学
 ├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
 ├── README.md              # 中文
 └── README.en.md           # English
 ```
@@ -374,14 +426,34 @@ Day4+ 会装 torch。关其它占内存程序，或只进单个 day 目录 sync�
 轨①：**Day 1–60 全部 `available`。** 轨②：**s01–s24 全部 `available`（收官章已发布）。** 轨③：**`in_progress`**（从 Phase 0 起按课发布切片，见 [tracks/ai-engineering/](tracks/ai-engineering/)）。
 </details>
 
+<details>
+<summary><strong>可以组队学，或帮忙改文档吗？</strong></summary>
+
+可以。约好同一 Day / 章，各自跑验收命令，把输出贴到 [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions)。命令失败开 Issue。发现步骤含糊、命令过时、另一套系统多出来的坑，直接按 [CONTRIBUTING.md](CONTRIBUTING.md) 提小 PR。节奏见 [docs/STUDY.md](docs/STUDY.md)。
+</details>
+
 ---
 
-## 贡献
+<a id="learn-together"></a>
 
-- 跑不通 → [提 Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose)（写明轨 + Day/章/课 + 环境）
-- 改教程/代码 → [CONTRIBUTING.md](CONTRIBUTING.md)
+## 一起学 · 一起补
 
-觉得有用可以给本仓、[AgentGuide](https://github.com/adongwanai/AgentGuide)、[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 和 [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 点个 Star。
+这是跟练仓，欢迎学习者一起把材料补完整。优先欢迎这些贡献：
+
+| 类型 | 你可以做什么 |
+|------|----------------|
+| 提问 / 组队 | 到 [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions) 约同一 Day / 章、贴验收输出 |
+| 文档 | 改错字、补你踩过的坑、把含糊步骤写成可抄命令 |
+| 复现 | 在 Linux / Windows / 其他模型上跑通后，补环境说明 |
+| 代码 | 修验收命令、补失败路径；范围尽量落在单日 / 单章 / 单课 |
+| 翻译 | 按篇翻译 `notes/` 长文 |
+
+- 组队、进度、互相核对 → [Discussions](https://github.com/moyunzero/agent-dev-practice/discussions)
+- 跑不通 → [选模板开 Issue](https://github.com/moyunzero/agent-dev-practice/issues/new/choose)（写明轨 + Day/章/课 + 环境）
+- 改教程 / 代码 → [CONTRIBUTING.md](CONTRIBUTING.md)
+- 学习节奏 → [docs/STUDY.md](docs/STUDY.md)
+
+觉得有用可以给本仓、[AgentGuide](https://github.com/adongwanai/AgentGuide)、[learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) 和 [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 点个 Star。Star 方便你之后回来，也让更多人找得到这份跟练材料。
 
 ---
 
