@@ -19,5 +19,6 @@ Published per mastered lesson. Rows move to `available` after mastery + article 
 | 06 | Python Environments | `available` | [06-python-environments.md](./p00/06-python-environments.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/06-python-environments/) |
 | 07 | Docker for AI | `available` | [07-docker-for-ai.md](./p00/07-docker-for-ai.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/07-docker-for-ai/) |
 | 08 | Editor Setup | `available` | [08-editor-setup.md](./p00/08-editor-setup.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/08-editor-setup/) |
+| 09 | Data Management | `available` | [09-data-management.md](./p00/09-data-management.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/09-data-management/) |
 
 Full curriculum and quizzes remain upstream.
