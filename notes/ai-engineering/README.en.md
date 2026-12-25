@@ -21,5 +21,6 @@ Published per lesson. A row becomes `available` when the runnable slice, accepta
 | 08 | Editor Setup | `available` | [08-editor-setup.md](./p00/08-editor-setup.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/08-editor-setup/) |
 | 09 | Data Management | `available` | [09-data-management.md](./p00/09-data-management.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/09-data-management/) |
 | 10 | Terminal & Shell | `available` | [10-terminal-and-shell.md](./p00/10-terminal-and-shell.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/10-terminal-and-shell/) |
+| 11 | Linux for AI | `available` | [11-linux-for-ai.md](./p00/11-linux-for-ai.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/11-linux-for-ai/) |
 
 Full curriculum and quizzes remain upstream.
