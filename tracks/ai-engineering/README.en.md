@@ -13,7 +13,7 @@ Long-form notes (Chinese): [`notes/ai-engineering/`](../../notes/ai-engineering/
 
 | Phase | Topic | Status | Slice root |
 |------:|-------|:------:|------------|
-| 0 | Setup & Tooling | `in_progress` | [p00-setup-and-tooling](./p00-setup-and-tooling/) ([01](./p00-setup-and-tooling/01-dev-environment/) · [02](./p00-setup-and-tooling/02-git-and-collaboration/) · [03](./p00-setup-and-tooling/03-gpu-setup-and-cloud/) · [04](./p00-setup-and-tooling/04-apis-and-keys/) · [05](./p00-setup-and-tooling/05-jupyter-notebooks/) · [06](./p00-setup-and-tooling/06-python-environments/) · [07](./p00-setup-and-tooling/07-docker-for-ai/) · [08](./p00-setup-and-tooling/08-editor-setup/) · [09](./p00-setup-and-tooling/09-data-management/) `available`) |
+| 0 | Setup & Tooling | `in_progress` | [p00-setup-and-tooling](./p00-setup-and-tooling/) ([01](./p00-setup-and-tooling/01-dev-environment/) · [02](./p00-setup-and-tooling/02-git-and-collaboration/) · [03](./p00-setup-and-tooling/03-gpu-setup-and-cloud/) · [04](./p00-setup-and-tooling/04-apis-and-keys/) · [05](./p00-setup-and-tooling/05-jupyter-notebooks/) · [06](./p00-setup-and-tooling/06-python-environments/) · [07](./p00-setup-and-tooling/07-docker-for-ai/) · [08](./p00-setup-and-tooling/08-editor-setup/) · [09](./p00-setup-and-tooling/09-data-management/) · [10](./p00-setup-and-tooling/10-terminal-and-shell/) `available`) |
 | 1 | Math Foundations | `planned` | — |
 | 2 | ML Fundamentals | `planned` | — |
 | 3 | Deep Learning Core | `planned` | — |

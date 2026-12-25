@@ -20,5 +20,6 @@
 | 07 | Docker for AI | `available` | [07-docker-for-ai.md](./p00/07-docker-for-ai.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/07-docker-for-ai/) |
 | 08 | Editor Setup | `available` | [08-editor-setup.md](./p00/08-editor-setup.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/08-editor-setup/) |
 | 09 | Data Management | `available` | [09-data-management.md](./p00/09-data-management.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/09-data-management/) |
+| 10 | Terminal & Shell | `available` | [10-terminal-and-shell.md](./p00/10-terminal-and-shell.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/10-terminal-and-shell/) |
 
 完整课程与测验以上游为准。

@@ -16,3 +16,4 @@
 | 07 | Docker for AI | `available` | [07-docker-for-ai](./07-docker-for-ai/) | [notes](../../../notes/ai-engineering/p00/07-docker-for-ai.md) |
 | 08 | Editor Setup | `available` | [08-editor-setup](./08-editor-setup/) | [notes](../../../notes/ai-engineering/p00/08-editor-setup.md) |
 | 09 | Data Management | `available` | [09-data-management](./09-data-management/) | [notes](../../../notes/ai-engineering/p00/09-data-management.md) |
+| 10 | Terminal & Shell | `available` | [10-terminal-and-shell](./10-terminal-and-shell/) | [notes](../../../notes/ai-engineering/p00/10-terminal-and-shell.md) |
