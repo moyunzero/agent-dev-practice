@@ -22,5 +22,6 @@
 | 09 | Data Management | `available` | [09-data-management.md](./p00/09-data-management.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/09-data-management/) |
 | 10 | Terminal & Shell | `available` | [10-terminal-and-shell.md](./p00/10-terminal-and-shell.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/10-terminal-and-shell/) |
 | 11 | Linux for AI | `available` | [11-linux-for-ai.md](./p00/11-linux-for-ai.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/11-linux-for-ai/) |
+| 12 | Debugging & Profiling | `available` | [12-debugging-and-profiling.md](./p00/12-debugging-and-profiling.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/12-debugging-and-profiling/) |
 
 完整课程与测验以上游为准。

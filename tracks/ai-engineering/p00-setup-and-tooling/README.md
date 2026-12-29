@@ -18,3 +18,4 @@
 | 09 | Data Management | `available` | [09-data-management](./09-data-management/) | [notes](../../../notes/ai-engineering/p00/09-data-management.md) |
 | 10 | Terminal & Shell | `available` | [10-terminal-and-shell](./10-terminal-and-shell/) | [notes](../../../notes/ai-engineering/p00/10-terminal-and-shell.md) |
 | 11 | Linux for AI | `available` | [11-linux-for-ai](./11-linux-for-ai/) | [notes](../../../notes/ai-engineering/p00/11-linux-for-ai.md) |
+| 12 | Debugging & Profiling | `available` | [12-debugging-and-profiling](./12-debugging-and-profiling/) | [notes](../../../notes/ai-engineering/p00/12-debugging-and-profiling.md) |
