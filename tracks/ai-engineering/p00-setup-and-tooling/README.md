@@ -1,6 +1,6 @@
 # Phase 0 — Setup & Tooling
 
-> **状态**：`in_progress`  
+> **状态**：`available`
 > **上游**：[`phases/00-setup-and-tooling/`](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling)
 
 课级可跑切片在掌握并同步后出现于此目录下。尚未发布的课保持 `planned`，不预建空壳。
@@ -19,3 +19,4 @@
 | 10 | Terminal & Shell | `available` | [10-terminal-and-shell](./10-terminal-and-shell/) | [notes](../../../notes/ai-engineering/p00/10-terminal-and-shell.md) |
 | 11 | Linux for AI | `available` | [11-linux-for-ai](./11-linux-for-ai/) | [notes](../../../notes/ai-engineering/p00/11-linux-for-ai.md) |
 | 12 | Debugging & Profiling | `available` | [12-debugging-and-profiling](./12-debugging-and-profiling/) | [notes](../../../notes/ai-engineering/p00/12-debugging-and-profiling.md) |
+| 13 | Python for AI Engineering | `available` | [13-python-for-ai-engineering](./13-python-for-ai-engineering/) | [notes](../../../notes/ai-engineering/p00/13-python-for-ai-engineering.md) |

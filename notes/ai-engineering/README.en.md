@@ -23,5 +23,6 @@ Published per lesson. A row becomes `available` when the runnable slice, accepta
 | 10 | Terminal & Shell | `available` | [10-terminal-and-shell.md](./p00/10-terminal-and-shell.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/10-terminal-and-shell/) |
 | 11 | Linux for AI | `available` | [11-linux-for-ai.md](./p00/11-linux-for-ai.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/11-linux-for-ai/) |
 | 12 | Debugging & Profiling | `available` | [12-debugging-and-profiling.md](./p00/12-debugging-and-profiling.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/12-debugging-and-profiling/) |
+| 13 | Python for AI Engineering | `available` | [13-python-for-ai-engineering.md](./p00/13-python-for-ai-engineering.md) | [slice](../../tracks/ai-engineering/p00-setup-and-tooling/13-python-for-ai-engineering/) |
 
 Full curriculum and quizzes remain upstream.

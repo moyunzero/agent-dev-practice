@@ -23,5 +23,6 @@
 | 10 | Terminal & Shell | `available` | [10-terminal-and-shell.md](./p00/10-terminal-and-shell.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/10-terminal-and-shell/) |
 | 11 | Linux for AI | `available` | [11-linux-for-ai.md](./p00/11-linux-for-ai.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/11-linux-for-ai/) |
 | 12 | Debugging & Profiling | `available` | [12-debugging-and-profiling.md](./p00/12-debugging-and-profiling.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/12-debugging-and-profiling/) |
+| 13 | Python for AI Engineering | `available` | [13-python-for-ai-engineering.md](./p00/13-python-for-ai-engineering.md) | [切片](../../tracks/ai-engineering/p00-setup-and-tooling/13-python-for-ai-engineering/) |
 
 完整课程与测验以上游为准。
